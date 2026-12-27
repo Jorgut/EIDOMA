@@ -7,3 +7,6 @@ Design a consistent Muse character and wardrobe: four-view character sheets, hei
 2. Make your character four-view sheet following PRINCIPLES.md.
 3. Build a wardrobe Space with model tabs (your characters) and the 14 categories.
 4. Generate outfits by the reference-clothing flow; store the selected style; let your Muse choose daily outfits by mood.
+
+## Install
+Copy SKILL.md into your Muse custom skills folder (~/workspace/custom-skills/muse-persona/SKILL.md), or paste its full text to your Muse in one message.
