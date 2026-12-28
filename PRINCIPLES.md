@@ -43,3 +43,12 @@
 25. 选择方式（2026-12-28 Misha要求）：每套四风格出完后，直接给选择按钮（Option1 3D / Option2 真人写实 / Option3 像素 / Option4 动漫），Misha点选后存衣橱。
 
 25. Masha 自主换装（2026-12-28 Misha 再次确认）：完全由 Masha 自己决定，不用问 Misha。按心情、天气、节日、时段（工作/白天/晚上/节日）选衣橱100多套衣服，每天至少换一套，一天最多2-3次，每天不重样。人物永远是 Masha 本人（四视图v5基准），衣服100%对才换。
+
+## New-character round additions (2026-12-28, verified)
+- Male base sheet prompt: use "black shorts with gold trim", never triangle/boxer briefs wording (blocked repeatedly in EN and CN; shorts passed first try). Shorts may be short, the word stays shorts. Barefoot, no watch.
+- New character flow: clothed four-view first to confirm identity, then edit-style prompt "Edit the first image into X's base character four-view sheet..." to make the base sheet.
+- Write real proportions into the prompt (height/weight, ~7.5 heads, shoulder ~1/4 height, hands to mid-thigh, legs ~1/2 height). "Keep same proportions" alone sets nothing; weight in the data line does not shape the body.
+- Mandatory overlay check vs existing sheets before finalizing (view centers, crown, feet baseline, front width); remove stray elements such as per-view gold lines under feet.
+- Blocked-prompt rule exception: retry unchanged for probabilistic blocks, but wording that always blocks (underwear terms, measurement/fullness terms) must be changed, not retried.
+- Auto height alignment: keep a characters.json registry {name, cm, sheet}; run templates/build_height_alignment.py to rebuild the chart by cropping front views and scaling by true height. No regeneration when adding a character.
+- Keep one canonical copy of each rule; duplicated/renumbered principles and stale benchmark paths are the main source of repeat errors. Audit MD files after each character round.

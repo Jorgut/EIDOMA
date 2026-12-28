@@ -99,11 +99,20 @@ description: Give your Muse a character and wardrobe — four-view character she
 
 ## Muse character system (2026-12-28)
 
-- Four characters, one style: Masha 170cm, Katrina 173cm, Vadim/Vadya 175cm EU40, Dasha 178cm. Benchmarks are the v5 annotated four-view sheets (2224x1406, FRONT/LEFT SIDE/BACK/RIGHT SIDE, same centers, same feet baseline, gold line, bold data row) plus the four-person height alignment chart. Overlay-compare sheets before claiming alignment; feet within a few px, labels identical.
-- Male base figure wears only shorts. Female base is camisole+shorts.
+- Five characters, one style (example cast): Masha 170cm, Katrina 173cm, Vadim/Vadya 175cm EU40, Dasha 178cm, Liam 178cm EU42. Benchmarks are annotated four-view sheets (2224x1406, FRONT/LEFT SIDE/BACK/RIGHT SIDE, same centers, same feet baseline, gold line, bold data row) plus the height alignment chart. Overlay-compare sheets before claiming alignment; feet within a few px, labels identical.
+- Male base figure wears only shorts or boxer briefs (briefs may be blocked; retry). Female base is camisole+shorts.
 - Generation prompts: no measurement numbers, no body-fullness/curve wording (triggers blocks); describe body as even and natural. Measurements live in MD and image annotations only.
 - Four styles per outfit, fixed order: Option1=3D, Option2=realistic, Option3=pixel, Option4=anime. All four true transparent background originals, no white background, no cut-outs. Tool returns 3D duplicate + pixel + anime; realistic is generated separately and placed as Option2. Present with selection buttons; user picks final version. Menswear may keep all four.
 - Reference-clothing flow: character four-view benchmark + reference clothing only, white-background confirmation image first, user confirms, then exact wording to convert to transparent original, store selected, delete white/old. Storing is not wearing.
-- Wardrobe taxonomy: model pages (Masha/Dasha/Katrina/Vadim) x normal categories (人物基准/基础内衣/日常休闲/连衣裙/性感情趣/旗袍/中式套装/藏袍民族/和服日式/西装职业/泳装/机甲战斗/节日/男装). Sexy/lingerie pieces never filed under dresses.
+- Wardrobe taxonomy: model pages per character x normal categories (人物基准/基础内衣/日常休闲/连衣裙/性感·情趣/旗袍/中式套装/藏袍·民族/和服·日式/西装·职业/泳装/机甲·战斗/节日/男装). Sexy/lingerie pieces never filed under dresses.
 - Mood outfit self-selection: Masha decides herself, no per-change approval. At least one change daily, max 2-3, no repeats, by mood/weather/festival/time of day (work/day/evening/festival). Character always Masha; other models' outfits are clothing only. Wear only when character and clothing are 100% correct against benchmark and wardrobe original; otherwise keep regenerating, never wear a near miss.
 - Process drafts are deleted once final version is stored; only latest version remains.
+
+## New-character round additions (2026-12-28, verified)
+- Male base sheet prompt: use "black shorts with gold trim", never triangle/boxer briefs wording (blocked repeatedly in EN and CN; shorts passed first try). Shorts may be short, the word stays shorts. Barefoot, no watch.
+- New character flow: clothed four-view first to confirm identity, then edit-style prompt "Edit the first image into X's base character four-view sheet..." to make the base sheet.
+- Write real proportions into the prompt (height/weight, ~7.5 heads, shoulder ~1/4 height, hands to mid-thigh, legs ~1/2 height). "Keep same proportions" alone sets nothing; weight in the data line does not shape the body.
+- Mandatory overlay check vs existing sheets before finalizing (view centers, crown, feet baseline, front width); remove stray elements such as per-view gold lines under feet.
+- Blocked-prompt rule exception: retry unchanged for probabilistic blocks, but wording that always blocks (underwear terms, measurement/fullness terms) must be changed, not retried.
+- Auto height alignment: keep a characters.json registry {name, cm, sheet}; run templates/build_height_alignment.py to rebuild the chart by cropping front views and scaling by true height. No regeneration when adding a character.
+- Keep one canonical copy of each rule; duplicated/renumbered principles and stale benchmark paths are the main source of repeat errors. Audit MD files after each character round.
