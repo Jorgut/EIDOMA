@@ -3,6 +3,7 @@
 ![License](https://img.shields.io/badge/license-CC%20BY--NC-blue) ![MCP](https://img.shields.io/badge/MCP-server-green)
 ![Instagram](https://img.shields.io/badge/Instagram-Avatar-pink) ![WhatsApp](https://img.shields.io/badge/WhatsApp-Avatar-green) ![Meta](https://img.shields.io/badge/Meta-Avatar-blue)
 ![Grok](https://img.shields.io/badge/Grok-compatible-black) ![ChatGPT](https://img.shields.io/badge/ChatGPT-compatible-green)
+![Claude](https://img.shields.io/badge/Claude-compatible-orange) ![Gemini](https://img.shields.io/badge/Gemini-compatible-blue) ![Copilot](https://img.shields.io/badge/Copilot-compatible-black) ![Cursor](https://img.shields.io/badge/Cursor-compatible-grey)
 
 给 Muse 设计一个一致的人物形象和衣橱系统：人物四视图、身高对位、模特页、服装分类、四风格（3D/真人/像素/动漫，真透明）、按心情自主换装。
 
