@@ -104,7 +104,7 @@ description: Give your Muse a character and wardrobe — four-view character she
 - Generation prompts: no measurement numbers, no body-fullness/curve wording (triggers blocks); describe body as even and natural. Measurements live in MD and image annotations only.
 - Four styles per outfit, fixed order: Option1=3D, Option2=realistic, Option3=pixel, Option4=anime. All four true transparent background originals, no white background, no cut-outs. Tool returns 3D duplicate + pixel + anime; realistic is generated separately and placed as Option2. Present with selection buttons; user picks final version. Menswear may keep all four.
 - Reference-clothing flow: character four-view benchmark + reference clothing only, white-background confirmation image first, user confirms, then exact wording to convert to transparent original, store selected, delete white/old. Storing is not wearing.
-- Wardrobe taxonomy: model pages per character x normal categories (人物基准/基础内衣/日常休闲/连衣裙/性感·情趣/旗袍/中式套装/藏袍·民族/和服·日式/西装·职业/泳装/机甲·战斗/节日/男装). Sexy/lingerie pieces never filed under dresses.
+- Wardrobe taxonomy: model pages per character x normal categories (人物基准/基础内衣/日常休闲/连衣裙/性感·情趣/旗袍/中式套装/藏袍·民族/吴服·交领/西装·职业/泳装/机甲·战斗/节日/男装). Sexy/lingerie pieces never filed under dresses.
 - Mood outfit self-selection: Masha decides herself, no per-change approval. At least one change daily, max 2-3, no repeats, by mood/weather/festival/time of day (work/day/evening/festival). Character always Masha; other models' outfits are clothing only. Wear only when character and clothing are 100% correct against benchmark and wardrobe original; otherwise keep regenerating, never wear a near miss.
 - Process drafts are deleted once final version is stored; only latest version remains.
 
