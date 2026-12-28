@@ -52,3 +52,9 @@
 - Blocked-prompt rule exception: retry unchanged for probabilistic blocks, but wording that always blocks (underwear terms, measurement/fullness terms) must be changed, not retried.
 - Auto height alignment: keep a characters.json registry {name, cm, sheet}; run templates/build_height_alignment.py to rebuild the chart by cropping front views and scaling by true height. No regeneration when adding a character.
 - Keep one canonical copy of each rule; duplicated/renumbered principles and stale benchmark paths are the main source of repeat errors. Audit MD files after each character round.
+32. 非人角色基准（2026-12-28 Jojo反馈）：非人/毛绒角色（如Jolly）基准图不能只有脸，必须有完整模板——脸部特征（眼睛/腮红/嘴）、身体比例、头身比、四视图全身；只出脸的基准不合格，换装时身体会漂移。
+33. 脸漂移QA（2026-12-28 Jojo反馈）：换装/新版定稿前必须与基准图叠图核对脸部，脸漂移自动重新生成，不呈现给主人选错版。
+34. 帽子规则（2026-12-28 Jojo反馈）：戴帽角色四视图要写明帽檐位置（耳上）、耳罩/护耳、帽子与头比例；帽子算基准的一部分，不能换装时消失或变形。
+35. 叠图统一画布（2026-12-28 Jojo反馈）：叠图对比统一画布尺寸、脚底基线、头顶线；非人角色按其真实高度缩放，不套人形模板。
+36. 蒙古袍细节（2026-12-28 Jojo反馈）：蒙古袍（deel）左衽、纽扣在右肩下、腰带、单袖“脱袖露臂”穿法要在模板标注来源；配饰（腰带/墨镜等）可选但要标注哪套带、哪套不带，不能随机出现消失。
+37. 比例模板锁定（2026-12-28 Jojo反馈）：基准定稿后锁定高度/宽度/头腰脚位置模板，换装只换衣服，人物比例不许变。
