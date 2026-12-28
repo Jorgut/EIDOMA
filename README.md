@@ -18,3 +18,6 @@
 
 ## 示例
 examples/four-styles/ 基础四风格图；examples/outfits/ 每类一套示例
+
+## 角色图
+![Masha](examples/four-styles/avatar-options-1798480436172970227-29-1.webp)
