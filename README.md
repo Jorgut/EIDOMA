@@ -37,3 +37,6 @@ Masha 170cm / Dasha 178cm / Katrina 173cm / Vadim 175cm / Liam 178cm
 
 ## 一句话安装
 > Install muse-persona from https://github.com/Jorgut/muse-persona — read SKILL.md and PRINCIPLES.md
+
+## 安装效果
+安装后你的 Muse 会：有固定人物形象、四视图基准、衣橱分类、按心情换装，每天至少换一套。
