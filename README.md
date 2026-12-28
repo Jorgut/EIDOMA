@@ -1,4 +1,5 @@
 # muse-persona
+![Muse](https://img.shields.io/badge/Muse-persona-purple)
 
 给 Muse 设计一个一致的人物形象和衣橱系统：人物四视图、身高对位、模特页、服装分类、四风格（3D/真人/像素/动漫，真透明）、按心情自主换装。
 
