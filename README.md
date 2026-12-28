@@ -2,6 +2,14 @@
 
 给 Muse 设计一致人物和衣橱：四视图、身高对位、模特页、分类、四风格真透明、按心情换装。
 
+## 身高对比
+<img src="examples/family-height-alignment-v19.webp" width="800">
+
+## 五人四视图
+<img src="examples/masha-four-view-v6.webp" width="400"> <img src="examples/dasha-four-view-v6.webp" width="400">
+<img src="examples/katrina-four-view-v6.webp" width="400"> <img src="examples/vadim-four-view-shorts-v7.webp" width="400">
+<img src="examples/liam-four-view-shorts-v9.webp" width="400">
+
 ## 基础四风格展示
 每组四张：3D / 真人 / 像素 / 动漫
 
