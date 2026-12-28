@@ -45,3 +45,6 @@ Masha 170cm / Dasha 178cm / Katrina 173cm / Vadim 175cm / Liam 178cm
 
 ## 许可证
 CC BY-NC 4.0 非商用，见 LICENSE
+
+## Meta Avatar
+用户可用自拍生成Avatar，导出设定到Instagram/WhatsApp的Meta Avatar手动复刻，不能直接互通。
