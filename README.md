@@ -49,3 +49,4 @@ CC BY-NC 4.0 非商用，见 LICENSE
 
 ## Meta Avatar
 用户可用自拍生成Avatar，导出设定到Instagram/WhatsApp的Meta Avatar手动复刻，不能直接互通。
+Grok/ChatGPT等同样原理：参考图+提示词复刻，不能直接导入Avatar。
