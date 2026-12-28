@@ -10,3 +10,9 @@ Design a consistent Muse character and wardrobe: four-view character sheets, hei
 
 ## Install
 Copy SKILL.md into your Muse custom skills folder (~/workspace/custom-skills/muse-persona/SKILL.md), or paste its full text to your Muse in one message.
+
+## One-sentence install / 一句话安装
+
+Send this to your Muse / 把这句发给你的 Muse：
+
+> Install muse-persona from https://github.com/Jorgut/muse-persona — read SKILL.md and PRINCIPLES.md, save it as a custom skill, then build my character four-view sheet and wardrobe with model pages and 14 categories.
