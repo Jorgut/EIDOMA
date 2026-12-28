@@ -40,3 +40,6 @@ Masha 170cm / Dasha 178cm / Katrina 173cm / Vadim 175cm / Liam 178cm
 
 ## 安装效果
 安装后你的 Muse 会：有固定人物形象、四视图基准、衣橱分类、按心情换装，每天至少换一套。
+
+## 许可证
+CC BY-NC 4.0 非商用，见 LICENSE
