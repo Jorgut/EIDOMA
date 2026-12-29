@@ -60,3 +60,7 @@ Yaki 白牦牛已完成四视图 → 原生透明动态精灵图 → ChatGPT Dot
 <img src="examples/yaki/evidence/dot-profile.png" width="160" alt="Yaki 实际启用后的 Dot 头像回读"> <img src="examples/yaki/yaki-four-view.png" width="550" alt="Yaki 最终四视图">
 
 查看 [Yaki 案例、操作流程与证据](examples/yaki/README.md) 和 [可复用的 Dot/Codex 适配说明](examples/yaki/PLATFORM_ADAPTER.md)。
+
+### 人形角色实测与小尺寸辨识度
+
+此前多个原创完整人形也已成功创建并使用。实际 iOS 设置截图显示，人形在同等显示高度下因细长体型、较小脸部和精细服装而较难辨认；Yaki 的紧凑大头比例更适合小尺寸动态头像。这是角色呈现与适配的限制，不是禁止人形。查看 [实际截图、原因分析与适配建议（English / 中文摘要）](examples/yaki/HUMAN_AVATAR_LEGIBILITY.md)。
