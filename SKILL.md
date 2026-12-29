@@ -116,3 +116,7 @@ description: Give your Muse a character and wardrobe — four-view character she
 - Blocked-prompt rule exception: retry unchanged for probabilistic blocks, but wording that always blocks (underwear terms, measurement/fullness terms) must be changed, not retried.
 - Auto height alignment: keep a characters.json registry {name, cm, sheet}; run templates/build_height_alignment.py to rebuild the chart by cropping front views and scaling by true height. No regeneration when adding a character.
 - Keep one canonical copy of each rule; duplicated/renumbered principles and stale benchmark paths are the main source of repeat errors. Audit MD files after each character round.
+
+## Optional platform adapter — ChatGPT Dot / Codex animated mascot
+
+When the user explicitly requests a ChatGPT Dot avatar or a Codex/Work pet, preserve the confirmed character reference and follow [the optional animated-pet adapter](examples/yaki/PLATFORM_ADAPTER.md). Do not treat a static four-view sheet as an importable sprite sheet, or treat pet creation as permission to activate it. Verify native transparency, all required animation states, gaze directions, structural/visual QA, and destination-specific activation readback. Do not alter another platform's current pet or overwrite archived character variants. Yaki is the first verified Dot deployment case; the shared format is supported by the Codex/Work pet system, whose active selection was not changed in this test.

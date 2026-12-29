@@ -52,3 +52,11 @@ CC BY-NC 4.0 非商用，见 LICENSE
 ## Meta Avatar
 用户可用自拍生成Avatar，导出设定到Instagram/WhatsApp的Meta Avatar手动复刻，不能直接互通。
 Grok/ChatGPT等同样原理：参考图+提示词复刻，不能直接导入Avatar。
+
+## ChatGPT Dot / Codex 动态角色（实验分支）
+
+Yaki 白牦牛已完成四视图 → 原生透明动态精灵图 → ChatGPT Dot 实际启用的闭环验证。此扩展不替换原五人衣橱体系，也不自动修改当前 Codex/Work 宠物。
+
+<img src="examples/yaki/evidence/dot-profile.png" width="160" alt="Yaki 实际启用后的 Dot 头像回读"> <img src="examples/yaki/yaki-four-view.png" width="550" alt="Yaki 最终四视图">
+
+查看 [Yaki 案例、操作流程与证据](examples/yaki/README.md) 和 [可复用的 Dot/Codex 适配说明](examples/yaki/PLATFORM_ADAPTER.md)。
