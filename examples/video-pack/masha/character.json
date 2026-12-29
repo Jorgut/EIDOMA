@@ -1,0 +1,20 @@
+{
+  "name": "masha",
+  "display_name": "Masha",
+  "type": "human",
+  "age": 26,
+  "height_cm": 170,
+  "style": "3d",
+  "outfit": { "name": "grey-denim", "wardrobe_id": null },
+  "face": "round face, large clear-framed glasses",
+  "hairstyle": "black hair, straight bangs, two side strands, low side bun",
+  "skin_tone": "fair",
+  "signature_features": ["large clear-framed glasses", "low side bun"],
+  "identity_sentence_zh": "黑发低侧丸子头、大透明框眼镜的年轻女性",
+  "identity_sentence_en": "young woman with black hair in a low side bun, large clear-framed glasses",
+  "do_not_drift": ["face shape", "glasses", "bun position", "outfit structure"],
+  "benchmark": { "four_view_version": "v6", "portrait_version": "v1" },
+  "pack_version": 1,
+  "source": "original",
+  "created_at": "2026-12-30"
+}
