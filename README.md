@@ -52,3 +52,6 @@ CC BY-NC 4.0 非商用，见 LICENSE
 ## Meta Avatar
 用户可用自拍生成Avatar，导出设定到Instagram/WhatsApp的Meta Avatar手动复刻，不能直接互通。
 Grok/ChatGPT等同样原理：参考图+提示词复刻，不能直接导入Avatar。
+
+## 视频素材包
+把角色素材导出为即梦、可灵等视频工具可用的角色包：必备9图+4文本、肖像标准、首帧留白、工具预设与实测记录、QA校准评分。规范见 [docs/video-pack.md](docs/video-pack.md)，模板在 templates/video-pack/。
