@@ -17,6 +17,12 @@ Send this to your Muse / 把这句发给你的 Muse：
 
 > Install muse-persona from https://github.com/Jorgut/muse-persona — read SKILL.md and PRINCIPLES.md, save it as a custom skill, then build my character four-view sheet and wardrobe with model pages and 19 categories.
 
+## Optional creative workflows and audience ratings
+
+The [Content Rating & Asset Authorization policy](CONTENT_POLICY.md) and [Skill-only creative prompts](prompts/CREATIVE_WORKFLOWS.md) extend the existing design principles without changing the character canon. They are a documentation preview, not a new generator or MCP enforcement implementation.
+
+> Install or update EIDOMA (legacy muse-persona) from https://github.com/Jorgut/muse-persona/tree/docs/eidoma-content-policy — read SKILL.md, PRINCIPLES.md, CONTENT_POLICY.md and prompts/CREATIVE_WORKFLOWS.md from this branch. Save the Skill and use its supported creative workflows with my authorized references, keeping private assets private and respecting the host model's content rules.
+
 ## Latest core A–D example (first five, 2026-12-30)
 
 Every character must complete A close-up 68 / B ID passport / C portrait / D four-view (PRINCIPLES.md 33).

@@ -5,6 +5,10 @@ description: Give your Muse a character and wardrobe — four-view character she
 
 # Character Wardrobe Iteration
 
+## Content rating, asset authorization and supported creative workflows
+
+Read [CONTENT_POLICY.md](CONTENT_POLICY.md) and [prompts/CREATIVE_WORKFLOWS.md](prompts/CREATIVE_WORKFLOWS.md) before creating, importing, editing or sharing assets. If installed as a single file, fetch these documents from the same repository revision; if unavailable, keep assets private and use only general-audience workflows. The host model's content rules, applicable law and asset permissions always take precedence over wardrobe instructions. Ratings never grant permission to generate restricted content. Never conceal prompts or retry, rephrase, or switch models or services to evade a content refusal. Stop that operation and offer a genuinely permitted alternative.
+
 ## Start from the settled principles and the exact source
 
 - Read the standing wardrobe principles and character notes from memory or the workspace before reviewing, regenerating or finalizing any outfit, and apply them without making the user restate them.
@@ -75,9 +79,9 @@ description: Give your Muse a character and wardrobe — four-view character she
 
 ## Handle image tool blocks honestly
 
-- Report a block as a block without claiming the outfit violates a rule, and give the options to retry, keep the original or skip to the next outfit.
+- Report a block accurately and distinguish content refusals from technical errors. Keep the original or offer a permitted alternative; retry only technical failures, not content refusals.
 
-- Retry or make a more compliant adaptation only as the user directs, and do not loop repeated retries that burn generation quota without a changed instruction.
+- Make genuinely policy-compliant adaptations only as the user directs. Do not repeatedly retry or reword a content refusal.
 
 - Offer to file feedback about a false block when the user believes the outfit is compliant, and file it only on their go ahead.
 
@@ -100,8 +104,8 @@ description: Give your Muse a character and wardrobe — four-view character she
 ## Muse character system (2026-12-28)
 
 - Five characters, one style (example cast): Masha 170cm, Katrina 173cm, Vadim/Vadya 175cm EU40, Dasha 178cm, Liam 178cm EU42. Benchmarks are annotated four-view sheets (2224x1406, FRONT/LEFT SIDE/BACK/RIGHT SIDE, same centers, same feet baseline, gold line, bold data row) plus the height alignment chart. Overlay-compare sheets before claiming alignment; feet within a few px, labels identical.
-- Male base figure wears only shorts or boxer briefs (briefs may be blocked; retry). Female base is camisole+shorts.
-- Generation prompts: no measurement numbers, no body-fullness/curve wording (triggers blocks); describe body as even and natural. Measurements live in MD and image annotations only.
+- For base figure sheets use non-explicit, opaque clothing; male base wears shorts and female base wears camisole and shorts.
+- Use natural proportions and appropriate garment-focused language. Keep measurement data in the character record and annotations when needed for consistency.
 - Four styles per outfit, fixed order: Option1=3D, Option2=realistic, Option3=pixel, Option4=anime. All four true transparent background originals, no white background, no cut-outs. Tool returns 3D duplicate + pixel + anime; realistic is generated separately and placed as Option2. Present with selection buttons; user picks final version. Menswear may keep all four.
 - Reference-clothing flow: character four-view benchmark + reference clothing only, white-background confirmation image first, user confirms, then exact wording to convert to transparent original, store selected, delete white/old. Storing is not wearing.
 - Wardrobe taxonomy: model pages per character x normal categories (人物基准/基础内衣/日常休闲/连衣裙/性感·情趣/旗袍/中式套装/藏袍·民族/吴服·交领/西装·职业/泳装/机甲·战斗/节日/男装). Sexy/lingerie pieces never filed under dresses.
@@ -110,10 +114,10 @@ description: Give your Muse a character and wardrobe — four-view character she
 - Process drafts are deleted once final version is stored; only latest version remains.
 
 ## New-character round additions (2026-12-28, verified)
-- Male base sheet prompt: use "black shorts with gold trim", never triangle/boxer briefs wording (blocked repeatedly in EN and CN; shorts passed first try). Shorts may be short, the word stays shorts. Barefoot, no watch.
+- Male base sheet: opaque black shorts with gold trim, barefoot, no watch. Maintain the character's established identity.
 - New character flow: clothed four-view first to confirm identity, then edit-style prompt "Edit the first image into X's base character four-view sheet..." to make the base sheet.
 - Write real proportions into the prompt (height/weight, ~7.5 heads, shoulder ~1/4 height, hands to mid-thigh, legs ~1/2 height). "Keep same proportions" alone sets nothing; weight in the data line does not shape the body.
 - Mandatory overlay check vs existing sheets before finalizing (view centers, crown, feet baseline, front width); remove stray elements such as per-view gold lines under feet.
-- Blocked-prompt rule exception: retry unchanged for probabilistic blocks, but wording that always blocks (underwear terms, measurement/fullness terms) must be changed, not retried.
+- Content refusals are not an exception: stop the requested operation and follow the Content Policy. Retry technical failures only when appropriate.
 - Auto height alignment: keep a characters.json registry {name, cm, sheet}; run templates/build_height_alignment.py to rebuild the chart by cropping front views and scaling by true height. No regeneration when adding a character.
 - Keep one canonical copy of each rule; duplicated/renumbered principles and stale benchmark paths are the main source of repeat errors. Audit MD files after each character round.
