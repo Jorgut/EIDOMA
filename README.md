@@ -1,64 +1,28 @@
 # muse-persona
-![Muse](https://img.shields.io/badge/Muse-persona-purple)
-![License](https://img.shields.io/badge/license-CC%20BY--NC-blue) ![MCP](https://img.shields.io/badge/MCP-server-green)
-![Instagram](https://img.shields.io/badge/Instagram-Avatar-pink) ![WhatsApp](https://img.shields.io/badge/WhatsApp-Avatar-green) ![Meta](https://img.shields.io/badge/Meta-Avatar-blue)
-![Grok](https://img.shields.io/badge/Grok-compatible-black) ![ChatGPT](https://img.shields.io/badge/ChatGPT-compatible-green)
-![Claude](https://img.shields.io/badge/Claude-compatible-orange) ![Gemini](https://img.shields.io/badge/Gemini-compatible-blue) ![Copilot](https://img.shields.io/badge/Copilot-compatible-black) ![Cursor](https://img.shields.io/badge/Cursor-compatible-grey)
 
-给 Muse 设计一个一致的人物形象和衣橱系统：人物四视图、身高对位、模特页、服装分类、四风格（3D/真人/像素/动漫，真透明）、按心情自主换装。
+Design a consistent Muse character and wardrobe: four-view character sheets, height alignment, model pages, normal clothing taxonomy, four-style outfit generation (3D / realistic / pixel / anime, true transparent), and mood-based daily outfit self-selection.
 
-## 这是什么
-- 5个示例角色：Masha / Dasha / Katrina / Vadim / Liam
-- 衣橱分类：人物基准、基础四风格、基础形象、日常、睡衣、连衣裙、礼服、性感、旗袍、中式、民族、吴服交领、西装、制服、泳装、机甲、节日、男装、Drama秀场
-- 原则：脸和肤色最高优先级，发型可配衣服；链式编辑最多1次；只存3D真透明；旧版归档不删
+## Use
+1. Give SKILL.md to your Muse as a custom skill.
+2. Make your character four-view sheet following PRINCIPLES.md.
+3. Build a wardrobe Space with model tabs (your characters) and the 19 categories.
+4. Generate outfits by the reference-clothing flow; store the selected style; let your Muse choose daily outfits by mood.
 
-## 身高对比
-五人真实身高等比对位，脚底基线统一。
-<img src="examples/family-height-alignment-v19.webp" width="800">
+## Install
+Copy SKILL.md into your Muse custom skills folder (~/workspace/custom-skills/muse-persona/SKILL.md), or paste its full text to your Muse in one message.
 
-## 五人四视图
-Masha 170cm / Dasha 178cm / Katrina 173cm / Vadim 175cm / Liam 178cm
-<img src="examples/masha-four-view-v6.webp" width="400"> <img src="examples/dasha-four-view-v6.webp" width="400">
-<img src="examples/katrina-four-view-v6.webp" width="400"> <img src="examples/vadim-four-view-shorts-v7.webp" width="400">
-<img src="examples/liam-four-view-shorts-v9.webp" width="400">
+## One-sentence install / 一句话安装
 
-## 基础四风格
-每人一排四个：3D / 真人 / 像素 / 动漫
-### Masha
-<img src="examples/four-styles/avatar-options-1798480436172970227-29-1.webp" width="200"> <img src="examples/four-styles/avatar-options-1798480436172970227-29-2.webp" width="200"> <img src="examples/four-styles/avatar-options-1798480436172970227-29-3.webp" width="200"> <img src="examples/four-styles/avatar-options-1798480436172970227-29-4.webp" width="200">
-### Dasha
-<img src="examples/four-styles/avatar-options-1798480701966739988-32-1.webp" width="200"> <img src="examples/four-styles/avatar-options-1798480701966739988-32-2.webp" width="200"> <img src="examples/four-styles/avatar-options-1798480701966739988-32-3.webp" width="200"> <img src="examples/four-styles/avatar-options-1798480701966739988-32-4.webp" width="200">
-### Katrina
-<img src="examples/four-styles/avatar-options-1798480950960593223-36-1.webp" width="200"> <img src="examples/four-styles/avatar-options-1798480950960593223-36-2.webp" width="200"> <img src="examples/four-styles/avatar-options-1798480950960593223-36-3.webp" width="200"> <img src="examples/four-styles/avatar-options-1798480950960593223-36-4.webp" width="200">
-### Vadim
-<img src="examples/four-styles/avatar-options-1798481059722954037-38-1.webp" width="200"> <img src="examples/four-styles/avatar-options-1798481059722954037-38-2.webp" width="200"> <img src="examples/four-styles/avatar-options-1798481059722954037-38-3.webp" width="200"> <img src="examples/four-styles/avatar-options-1798481059722954037-38-4.webp" width="200">
-### Liam
-<img src="examples/four-styles/avatar-options-1798481208532722873-39-1.webp" width="200"> <img src="examples/four-styles/avatar-options-1798481208532722873-39-2.webp" width="200"> <img src="examples/four-styles/avatar-options-1798481208532722873-39-3.webp" width="200"> <img src="examples/four-styles/avatar-options-1798481208532722873-39-4.webp" width="200">
+Send this to your Muse / 把这句发给你的 Muse：
 
-## 怎么用
-1. 把 SKILL.md 给你的 Muse
-2. 按 PRINCIPLES.md 做四视图
-3. 建衣橱 Space
+> Install muse-persona from https://github.com/Jorgut/muse-persona — read SKILL.md and PRINCIPLES.md, save it as a custom skill, then build my character four-view sheet and wardrobe with model pages and 19 categories.
 
-## 一句话安装
-> Install muse-persona from https://github.com/Jorgut/muse-persona — read SKILL.md and PRINCIPLES.md
+## Latest core A–D example (first five, 2026-12-30)
 
-## 安装效果
-安装后你的 Muse 会：有固定人物形象、四视图基准、衣橱分类、按心情换装，每天至少换一套。
+Every character must complete A close-up 68 / B ID passport / C portrait / D four-view (PRINCIPLES.md 33).
 
-## 许可证
-CC BY-NC 4.0 非商用，见 LICENSE
-
-## Meta Avatar
-用户可用自拍生成Avatar，导出设定到Instagram/WhatsApp的Meta Avatar手动复刻，不能直接互通。
-Grok/ChatGPT等同样原理：参考图+提示词复刻，不能直接导入Avatar。
-
-## 衣橱分类示例
-
-每类一套示例，完整分类见 SKILL.md。
-
-<img src="examples/outfits/outfits-contact-sheet-v4.webp" width="720">
-
-## 视频素材包
-把角色素材导出为即梦、可灵等视频工具可用的角色包：必备9图+4文本、肖像标准、首帧留白、工具预设与实测记录、QA校准评分。规范见 [docs/video-pack.md](docs/video-pack.md)，模板在 templates/video-pack/。
-示例包：[examples/video-pack/masha](examples/video-pack/masha)（9张必备图逐张确认版）。
+![A close-up 68](examples/core5-latest/A-closeup68-labeled-contact.jpg)
+![B ID passport](examples/core5-latest/B-id-passport-labeled-contact.jpg)
+![C portrait](examples/core5-latest/C-portrait-labeled-contact.jpg)
+![D four-view](examples/core5-latest/D-four-view-contact.jpg)
+![Height alignment 841](examples/core5-latest/height-841.webp)

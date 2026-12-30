@@ -1,6 +1,6 @@
 ---
 name: muse_persona
-description: Give your Muse a character and wardrobe — four-view character sheet, model pages, 14 outfit categories, four-style transparent outfits, daily mood outfit selection.
+description: Give your Muse a character and wardrobe — four-view character sheet, model pages, 19 outfit categories, four-style transparent outfits, daily mood outfit selection.
 ---
 
 # Character Wardrobe Iteration
