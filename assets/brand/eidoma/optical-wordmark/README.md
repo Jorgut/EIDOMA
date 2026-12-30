@@ -15,7 +15,7 @@ Status: owner review, not final. Approved primary **Dasha C · GRAPHIC** unchang
 5. Eight assets passed byte checks and visual/technical proof; tiny-size legibility and platform runtime are separate unresolved tasks.
 
 ## Deliverables
-- Optical icon: black/white SVG (editable rect-path geometry, no embedded raster) + 1024 transparent PNG + 16/24/32/64 PNGs. Derived by simplifying the approved primary silhouette (bun/fringe/profile/glasses/shoulder retained), closing micro-holes and reinforcing the glasses bar/lens for tiny sizes. At large size it is intentionally blobby — do not use above 24 px; use the primary at 32 px+.
+- Optical icon: black/white SVG (editable rect-path geometry, no embedded raster) + 1024 transparent PNG + 16/24/32/64 PNGs. REDO 2026-12-30 from sole source `workspace/user/files/EIDOMA-Dasha-C-Graphic-Assets.zip` (owner-directed): kept contour subpaths [0,1,2,8,10,15,19,20,21,24,26] of 27 from zip black SVG (outer/bun/fringe/face/ear/shoulder/mouth), removed micro-detail subpaths (eye/nose/lens cuts/hair strands), tight square crop viewBox 33.40 33.40 445.20 445.20. Previous threshold-blob optical superseded. Glasses read as solid bar at 16-24px; use primary at 32px+.
 - Wordmark candidates: v1 geometric stroke (recommended), v2 grotesk tracked, v3 O-dot + open A; black/white PNGs.
 - Lockups: horizontal optical + v1, black/white (review only; production lockup should use primary mark).
 - Proof: `EIDOMA-Optical-Wordmark-Proof.png` — primary vs optical, reverse, actual 16/24/32/64 px + enlarged nearest, dark actuals, circle mask, wordmarks, palette.
@@ -26,7 +26,7 @@ Status: owner review, not final. Approved primary **Dasha C · GRAPHIC** unchang
 - SVG parses as XML, contains geometry, no `<image>`.
 - PNGs: optical 1024×1024 RGBA true alpha (corner alpha 0); size PNGs exact px.
 - PRINCIPLES blob unchanged; primary asset hashes unchanged vs asset README.
-- Visual QA: 16/24 px read as bun + fringe + glasses bar + shoulder in light/dark; face detail intentionally dropped. Residual: optical large-size form is rough; wordmark v1 A crossbar and spacing need owner pick/refine.
+- Visual QA (redo): contour identical to primary at large size; 16/24px actual+enlarged light/dark read bun+fringe+glasses bar+shoulder, face negative space retained. Residual: solid glasses bar (sunglasses-like) is optical trade-off, owner to approve; wordmark v1 A crossbar/spacing need owner pick.
 
 ## Closeout
 | Plane | Status | Evidence / residual |
@@ -38,4 +38,4 @@ Status: owner review, not final. Approved primary **Dasha C · GRAPHIC** unchang
 | Memory | out-of-scope | No memory writes |
 | Workspace | verified | Source copies under local eidoma-brand-work/source |
 
-Next checkpoint: owner picks wordmark (v1/v2/v3) and approves/rejects optical; then refine vector paths hand-drawn, lock palette/type, platform packaging as separate verified task. Do not merge/deploy/rename without approval.
+Checkpoint 2026-12-30 redo: zip-source optical + proof verified, pushed to feat/eidoma-brand only. Next: owner approves/rejects optical glasses bar + picks wordmark v1/v2/v3; then lock palette/type, platform packaging separate. Do not merge/deploy/rename without approval.

@@ -1,63 +1,63 @@
 {
   "EIDOMA-Dasha-C-Optical-black-16.png": {
-    "bytes": 569,
-    "sha256": "d734ce4d81d893d108121b95e65e295d60e1d33236f52c7da3e9548e0f619627"
+    "bytes": 438,
+    "sha256": "a7fa776b896bf9469611f043f7374a7f56490c3a3463b2a497628b6093ef4584"
   },
   "EIDOMA-Dasha-C-Optical-black-24.png": {
-    "bytes": 925,
-    "sha256": "b37a3ed50d3bf6e34ba740f1acb0b88ca8dd123699a556a7dc6479d3d95ff777"
+    "bytes": 722,
+    "sha256": "2517db19943d6a78aa16c151242d563d7e2ba360495339b5835188aa507d3d53"
   },
   "EIDOMA-Dasha-C-Optical-black-32.png": {
-    "bytes": 1331,
-    "sha256": "3b791f733c4ce0998f5959eab61bfb33fa1e2a9ad168de325b785d3af61510f6"
+    "bytes": 1074,
+    "sha256": "3ba14baa18cd58a216593d2d6a302d4b3687694c681cc1114b18547b4b04158d"
   },
   "EIDOMA-Dasha-C-Optical-black-64.png": {
-    "bytes": 2997,
-    "sha256": "81d54669ec059b6898989c2c247432add7c69d4b92e7c4321169a96b9a1f2266"
+    "bytes": 2764,
+    "sha256": "73e8db83c462c7c0281a031e3a81fd7deb4c40a1c104acd82b27e0d9aeaa5bfb"
   },
   "EIDOMA-Dasha-C-Optical-black.png": {
-    "bytes": 11721,
-    "sha256": "f35c4554a1b11cf3d0ed54ad56becc4991dcbf1e4ce2a2a147da8e40448a29ae"
+    "bytes": 86722,
+    "sha256": "b4e544505d9e8e9337a3a85a7dd85aaa4ace9dd9d667e7a1d4627c259da67656"
   },
   "EIDOMA-Dasha-C-Optical-black.svg": {
-    "bytes": 9172,
-    "sha256": "43b16eb211b0c797f2346c97489c3fead6c0df77f15bb786639cb57b8758848b"
+    "bytes": 11168,
+    "sha256": "7c5f18ca012b912fe7ccda6199f690b752d9f1f9e873709dafcb4e79a39a13aa"
   },
   "EIDOMA-Dasha-C-Optical-white-16.png": {
-    "bytes": 438,
-    "sha256": "afc989ec7d5f6567c8829575de0377937899b8048d677c823ab59cff6213be2d"
+    "bytes": 484,
+    "sha256": "a5cfe1a28c42c562df047557e7b0f68c6c8d1ce9e09927765b9bf4c489347534"
   },
   "EIDOMA-Dasha-C-Optical-white-24.png": {
-    "bytes": 684,
-    "sha256": "5f226b369ca4c04811022afef5d932846644e0ce369f602dd1be025bb9e0d9e1"
+    "bytes": 814,
+    "sha256": "133b83a780362b92dcb0712c65644f8547e33efb16b8a7ad22791f6726482869"
   },
   "EIDOMA-Dasha-C-Optical-white-32.png": {
-    "bytes": 967,
-    "sha256": "35f275c2ab89c7c737d1ba481eb328263e798c7797c75867179cc8f3bfc42a1c"
+    "bytes": 1189,
+    "sha256": "a6bef3f079c795c8bcacfefc65d8b24e04e432d7de054a59640312698af49116"
   },
   "EIDOMA-Dasha-C-Optical-white-64.png": {
-    "bytes": 2142,
-    "sha256": "ce0906ecbc1465613fabd9bbdc56b9a65e02245b13937e7ae555d30d38c6c155"
+    "bytes": 3128,
+    "sha256": "c6900b1a586298683f236439421fd2df5bfc019ec51da3e6fac0591afe5ee131"
   },
   "EIDOMA-Dasha-C-Optical-white.png": {
-    "bytes": 11716,
-    "sha256": "d4a76c87c4ebb6018855d60b1b7fc71ea18c6fe012866a95852bd396832b63dd"
+    "bytes": 99123,
+    "sha256": "a346d2c56fbb1e3f005a95a62f39386ae10774a147dfc88822ac099dda13b039"
   },
   "EIDOMA-Dasha-C-Optical-white.svg": {
-    "bytes": 9172,
-    "sha256": "83db0114f73e9c90194269bf60fdd9c626851f728c0d5d4793a84f5faf4ac423"
+    "bytes": 11168,
+    "sha256": "1eb3245df0ab57a6b427ae3df5be1b3aed961936c6d535d373b5825ceea13d26"
   },
   "EIDOMA-Lockup-horizontal-black.png": {
-    "bytes": 43988,
-    "sha256": "8a7b98b886df400f22c44e167b2afe2241d5e7a581a1484c02a49081c314d226"
+    "bytes": 59810,
+    "sha256": "a482063945f9eea7349c8d41b5e6157fce6486be1269bbf8311003eb306a1606"
   },
   "EIDOMA-Lockup-horizontal-white.png": {
-    "bytes": 32214,
-    "sha256": "0b81b7b4a8c1d4b21ade50df30d9f040fceab9d60dc2d0748b34a62dd41b88af"
+    "bytes": 48346,
+    "sha256": "6a900e3a730cceb609ff55d629178afdafe126c130b1232f91f04b5483c239dc"
   },
   "EIDOMA-Optical-Wordmark-Proof.png": {
-    "bytes": 195122,
-    "sha256": "4e891526fc9704d97f6df0f0d6b1c56bb43b6d0976e6df885371d0a46a43a22c"
+    "bytes": 296534,
+    "sha256": "259dd185355a98f548d8000e9dfcd38c23416c785c96f976819da10374bcc87b"
   },
   "EIDOMA-Wordmark-v1-black.png": {
     "bytes": 5361,
@@ -83,8 +83,8 @@
     "bytes": 5617,
     "sha256": "f81c5dfbf27681a9f846a8d3fe2b6b6504ae5142367e9c2dc002df25d81d3c6d"
   },
-  "manifest.json": {
-    "bytes": 3055,
-    "sha256": "2e06f9a2fff5549ef8d0094c406702e5d1ae5661eb193e6440bb4b0bc652ecfd"
+  "README.md": {
+    "bytes": 3956,
+    "sha256": "3551e9aa2eddde638581a85a5ba3e217c71e60f3e8dbeb420254af66f68dbaa9"
   }
 }
