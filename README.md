@@ -1,6 +1,10 @@
-# muse-persona
+# EIDOMA
 
-Design a consistent Muse character and wardrobe: four-view character sheets, height alignment, model pages, normal clothing taxonomy, four-style outfit generation (3D / realistic / pixel / anime, true transparent), and mood-based daily outfit self-selection.
+**Give intelligence a form.**
+
+EIDOMA (formerly Muse Persona) is a cross-platform design system for consistent, embodied AI characters: canonical character identity, wardrobe and appearance, animated avatars, and future desktop and spatial companions. The current Muse workflow supports four-view sheets, portrait standards, height alignment, model pages, 19 clothing categories, transparent outfit assets, and mood-based outfit selection.
+
+Read the [brand foundation and migration scope](docs/EIDOMA_BRAND.md). The latest [PRINCIPLES.md](PRINCIPLES.md) is the canonical production specification; earlier skill language is retained for compatibility where it does not conflict with current principles.
 
 ## Use
 1. Give SKILL.md to your Muse as a custom skill.
@@ -8,7 +12,9 @@ Design a consistent Muse character and wardrobe: four-view character sheets, hei
 3. Build a wardrobe Space with model tabs (your characters) and the 19 categories.
 4. Generate outfits by the reference-clothing flow; store the selected style; let your Muse choose daily outfits by mood.
 
-## Install
+## Install (compatibility)
+The existing repository address and skill identifier remain unchanged during the brand transition.
+
 Copy SKILL.md into your Muse custom skills folder (~/workspace/custom-skills/muse-persona/SKILL.md), or paste its full text to your Muse in one message.
 
 ## One-sentence install / 一句话安装
@@ -19,7 +25,7 @@ Send this to your Muse / 把这句发给你的 Muse：
 
 ## Latest core A–D example (first five, 2026-12-30)
 
-Every character must complete A close-up 68 / B ID passport / C portrait / D four-view (PRINCIPLES.md 33).
+Every character must complete A close-up 68 / B ID passport / C portrait / D four-view (PRINCIPLES.md 33), with three-round consistency review (principle 34).
 
 ![A close-up 68](examples/core5-latest/A-closeup68-labeled-contact.jpg)
 ![B ID passport](examples/core5-latest/B-id-passport-labeled-contact.jpg)
