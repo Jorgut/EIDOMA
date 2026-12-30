@@ -12,22 +12,9 @@ project: EIDOMA
 - Receiving agent: **Codex**. This is a repository-based, manual handoff via Skill Atlas. Skill Atlas does not start Codex, push commits, or confirm receipt; no receipt is claimed until Codex responds with the acceptance report below.
 - Repository: [Jorgut/muse-persona](https://github.com/Jorgut/muse-persona). Work on branch **`feat/eidoma-explore-site`**, created from `main` at `31f04f6` (Principle 35: daily X outfit posts introduce EIDOMA). Keep `main` intact. Do not merge, deploy, bind a domain, or publish without Misha's separate approval.
 - Project name: **EIDOMA** (approved 2026-12-30; legacy installation ID remains `muse_persona`). Canon: [PRINCIPLES.md](../PRINCIPLES.md) — 35 principles on this branch, including A/B/C/D core formats. Read [README.md](../README.md), [SKILL.md](../SKILL.md), and PRINCIPLES.md before editing. The approved brand mark is **Dasha C · GRAPHIC** (three-quarter over-the-shoulder) on `feat/eidoma-brand`; do not replace it with the abstract frontal C, and do not confuse Dasha, Masha, and Yaki.
-- Owner decision chain (2026-12-30, Misha): (1) pointed to https://eidosbox.work/ and said its exploration-mode interaction is very good, asked whether the wardrobe UI can work that way; (2) approved adding Explore mode to the wardrobe UI visual draft with Gallery retained; (3) after trying that prototype, said the interaction is still not good enough and asked whether it should be made directly as a website; (4) directed: hand this over via Skill Atlas to Codex to build the new one. This document is that handoff.
+- On 2026-12-30, Misha approved adding Explore alongside Gallery. After trying the wardrobe prototype, Misha requested a standalone website with better navigation and handed the work to Codex via Skill Atlas.
 
-## Evidence already gathered (do not redo, verify before relying)
-
-### eidosbox.work Explore, hands-on measured 2026-12-30 (desktop 1920px)
-
-- Entry: More (bottom-left) → hover "Default View" → List / Explore. Explore replaces the 3-pane List layout in place, URL unchanged, choice persists across reload. No Grid view.
-- Free state: full-bleed edge-to-edge grid of ~50+ uniform white typographic cards (category eyebrow, 2-line title, 2–3 line description, date), cut off at all four edges to imply continuation. No images on cards.
-- Depth cue is a radial depth-of-field vignette: center sharp, periphery progressively blurred/faded. No true 3D, no perspective scaling, card size constant.
-- Drag anywhere pans the canvas in 2D following the pointer; drag threshold suppresses the click after a real drag. No visible inertia. Vertical/horizontal wheel pans on that axis; content keeps coming without a boundary; duplicates appear at wrap seams (tiled dataset).
-- Click a card: it enlarges to a large center card, other grid cards vanish, a "discovering relations" pill shows for a few seconds, then ~6 smaller related cards animate in around the center (above/below/left/right/diagonals) connected by thin faint lines. Relation logic appears to be shared tags. Clicking a neighbor hops focus and regenerates the ring; the previous center reappears greyed/disabled.
-- Keyboard: Tab cycles cards in DOM order with visible focus, Enter opens, Escape exits to the free canvas. Arrow keys do not pan; +/−/0 do not zoom. No zoom control, minimap, reset/home, search, filter, or sort in Explore — those exist only in List view.
-- Return (X or Escape) does NOT restore position: the layout reshuffles every time. No breadcrumb or history. Getting lost is easy by design.
-- Panning was smooth at that dataset size; the only slow beat is the deliberate relation-discovery wait. Some detail previews render as empty grey boxes. Touch/pinch and mobile layout were NOT verified (no touch emulation available).
-
-### Muse Space prototype already built and judged insufficient
+## Existing wardrobe prototype
 
 - Space `yi-chu-ui-shi-jue-gao` (wardrobe UI visual draft, static, no backend) gained a Gallery/Explore toggle on 2026-12-30: 35 nodes (5 character anchors, 17 sample outfits, 5 portraits, 8 poses) clustered by character on a shared gold ground line with relative heights 170/173/175/178/178cm; drag/wheel pan, zoom/reset/fit-all, minimap jump, search/filter highlight-and-locate, center-sharp edge-fade, click-to-focus relation ring (~6 linked nodes with labeled reasons), hop history, Escape returns restoring exact position (no reshuffle). Gallery five zones, filter, search, and lightbox were preserved.
 - Verified by probe: mode toggle + persistence, relation ring hop/back, Escape position restore, search/filter locate, zoom/fit/reset, minimap, keyboard focus, mobile width without horizontal overflow, gallery regression. NOT verified: real-device touch (drag, pinch, Ctrl+wheel implemented via Pointer Events but untested on hardware), tablet width, dark mode and reduced-motion visual capture.
@@ -36,7 +23,7 @@ project: EIDOMA
 ## Critical facts (restate before editing)
 
 1. Build a **standalone website** Explore prototype, not another Muse Space. The Space version exists and was judged insufficient on interaction feel.
-2. Borrow eidosbox's spatial canvas + relation ring, but fix its flaws for wardrobe use: deterministic placement, return restores exact position, plus search/filter/zoom/minimap/reset/history that eidosbox lacks.
+2. Keep each character at a stable position on the canvas. Show related items around the selected item and restore the previous view on return. Support search, filters, zoom, a minimap, reset and navigation history.
 3. Sample data only for the prototype (5 core characters, ~17 outfits, 8 poses, 5 portraits). No private formal-wardrobe data, no backend, no accounts, no deployment or domain without Misha's approval.
 4. Preserve EIDOMA canon: 35 principles, A/B/C/D formats, character data accuracy (Masha 170 / Katrina 173 / Vadim 175 / Dasha 178 / Liam 178cm), black-purple-gold identity, approved Dasha C · GRAPHIC mark. Do not regenerate approved character imagery.
 5. Keep `main` intact; work on `feat/eidoma-explore-site`; report verification evidence and residuals honestly, especially real touch behavior.
@@ -59,7 +46,7 @@ Interaction requirements (the point of the rebuild — feel first):
 - Depth-of-field vignette (center sharp, periphery fade) without large-area backdrop-blur that kills frame rate.
 - Deterministic layout: character clusters as stable anchors on a shared ground line with true relative height scale; outfits placed predictably within/around their character; poses and portraits as distinct node types with type labels. Never reshuffle; return from focus restores exact camera position, zoom, and selection.
 - Click/tap a node: focus state with large center card and a ring of ~6 related nodes connected by lines, each link labeled with its reason (same character / same category / compatible pose / portrait / four-style variant / adjacent height). Reasons must match the sample data; do not fabricate relations. Clicking a neighbor hops focus and regenerates the ring; provide back/history; Escape/X returns to the canvas.
-- Persistent chrome eidosbox lacks: search, filters (character / category / type), counts, minimap or equivalent global locator, reset view. A list/grid fallback view for precise retrieval, sharing the same data.
+- Keep search, character/category/type filters, result counts, a global locator and reset controls available. Use the same data for the list or grid so users can find a specific item directly.
 - Keyboard: Tab/Enter/Escape at minimum, visible focus, focus follows camera; arrow-key spatial navigation if feasible.
 - Mobile/touch: one-finger pan, tap to focus, two-finger pinch zoom, no conflict with page scroll (the canvas owns the viewport), touch targets ≥38px, no horizontal overflow. Test at phone and tablet widths.
 - Performance: hundreds of outfit images must remain plausible — thumbnail tiers, lazy loading, render only viewport + buffer (virtualization) or GPU rendering; state the approach and measure pan smoothness with the sample set, and if possible with a synthetic 400-node set.
@@ -87,9 +74,9 @@ Data requirements:
 
 ## Skill Atlas execution evidence
 
-- [Skill Atlas](https://github.com/Jorgut/skill-atlas) pinned revision `008e9b3` (same revision Yaki's EIDOMA handoff recorded).
+- The handoff used Skill Atlas revision `008e9b3`, matching the revision in Yaki's EIDOMA handoff.
 - Masha executed its `handoff` command for task `eidoma-explore-site` in this repository checkout and generated a portable Markdown export; the generated record and this curated document together are the handoff. Skill Atlas does not push commits, start Codex, or confirm reading.
-- Evidence inputs: eidosbox.work hands-on browser report 2026-12-30; Space `yi-chu-ui-shi-jue-gao` inspection and build verification reports 2026-12-30; Misha's decision chain above.
+- Evidence includes the wardrobe prototype inspection, build checks and owner decisions recorded on 2026-12-30.
 
 ## Copyable receiving prompt
 
