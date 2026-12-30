@@ -67,4 +67,4 @@ Yaki 白牦牛已完成四视图 → 原生透明动态精灵图 → ChatGPT Dot
 
 ## 跨平台 AI 角色与空间交互研究（实验方向）
 
-从桌面宠物、AI 吉祥物、动态虚拟形象到具象化 AI 智能体及空间 AI 伙伴：保留一个角色身份基准，为不同屏幕、3D/AR 与 Agent 交互分别建立适配层。查看 [术语体系、参考案例与 Spatial AI Companion 路线](docs/PERSONA_TAXONOMY.md)。空间交互尚未实现，原衣橱和已验证资产保持不变。
+从桌面宠物、AI 吉祥物、动态虚拟形象到具象化 AI 智能体及空间 AI 伙伴：保留一个角色身份基准，为不同屏幕、3D/AR 与 Agent 交互分别建立适配层。查看 [术语体系、Yaki 验证与 Spatial AI Companion 路线](docs/PERSONA_TAXONOMY.md)。空间交互尚未实现，原衣橱和已验证资产保持不变。

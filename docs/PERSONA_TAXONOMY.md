@@ -30,20 +30,11 @@ Use a shared identity/reference layer (canonical four views, approved outfits, v
 
 Maintain one high-fidelity canonical character identity, not one compulsory format. Use derivatives with documented mappings and acceptance tests. Do not overwrite an approved source with a smaller display derivative or assume that all platforms import the same file.
 
-## 3. Reference landscape (public product documentation)
+## 3. Verified project examples
 
-| Product | Relevant direction | Evidence / boundary |
-|---|---|---|
-| ChatGPT Dot / Codex Work | Animated avatar, mascot, pet | [Yaki case](../examples/yaki/README.md) verifies Dot activation; Codex/Work library visibility, not active selection. [Human-avatar legibility test](../examples/yaki/HUMAN_AVATAR_LEGIBILITY.md). |
-| Meta Muse / Grok | Character or companion presentation | Relevant comparison platforms based on project discussion; no new import or runtime capability verified here. |
-| Replika | 3D companion and wardrobe | [Official update](https://replika.com/blog/replika-2-0-on-the-web). |
-| Project AIRI | Open-source companion, Live2D and VRM research | [Official repository](https://github.com/moeru-ai/airi). |
-| Utsuwa | VRM companion with voice, expressions and tools | [Official documentation](https://docs.utsuwa.ai/docs/overview/introduction). |
-| Masko Agent | Desktop mascot linked to agent states | [Official site](https://masko.ai/agent). Third-party adapter, not native custom-avatar support in every connected agent. |
-| Claude Code Buddy | Native virtual pet in Code | [Official documentation](https://code.claude.com/docs/en/buddy). Seasonal feature; arbitrary user asset import not established. |
-| Razer AVA | Desktop / hologram-style physical companion display | [Official product page](https://www.razer.com/ai/razer-ava-holo). Hardware/display integration and final feature availability require independent verification. |
+The [Yaki test](../examples/yaki/README.md) confirmed activation in Dot. The same asset appeared in the Codex/Work library, where the active selection was left unchanged. The [human-avatar test](../examples/yaki/HUMAN_AVATAR_LEGIBILITY.md) documents legibility at small sizes.
 
-These are research candidates; the links are public-source evidence, not a compatibility certification or permission to upload any character externally.
+Verify import, selection and live behavior separately for each adapter. Obtain authorization before sending character assets to any external service.
 
 ## 4. Future direction: Spatial AI Companion / 空间 AI 伙伴
 
@@ -63,8 +54,6 @@ Distinguish three display modes:
 2. **Real-time spatial presence:** use ARKit/RealityKit for idle, gaze, turn, wave and reaction states, spatially coherent shadows and appropriate occlusion. Keep animation and physical anchoring independent.
 3. **Spatial companion interaction:** add authorized conversational voice, gaze and gestures, user control, and safe permission boundaries for any agent actions. Do not claim a real conversation or persistence without runtime testing.
 4. **Additional displays:** investigate visionOS and external hologram-style hardware only after portable 3D model and animation acceptance. Publish device-specific results, not a universal interoperability claim.
-
-Sources: [Apple RealityKit](https://developer.apple.com/documentation/RealityKit), [ARKit 3D placement](https://developer.apple.com/documentation/arkit/placing-objects-and-handling-3d-interaction), [Apple Quick Look gallery](https://developer.apple.com/quick-look-gallery/), [Apple augmented-reality design guidance](https://developer.apple.com/design/human-interface-guidelines/augmented-reality).
 
 ## 5. Instructions for Muse and other agents
 
