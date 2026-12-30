@@ -1,25 +1,27 @@
-# EIDOMA Reference Studio — reference and roadmap (2026-12-30)
+# EIDOMA Reference Studio — product roadmap (2026-12-30)
 
 ## Decision
 EIDOMA remains a cross-platform system for consistent, embodied AI characters. Build an original visual reference workbench that combines a searchable asset library and composable generation recipes with a free-panning exploration canvas and relationship-driven focus. This is a separate feature, not a replacement for the existing wardrobe or brand work. Do not rename the repository, change Muse's installation ID, merge main or deploy without a separate decision.
 
-## Verified references
-- [AI Pose Gallery](https://ai-pose-gallery.anhao.app/) / [source](https://github.com/anhao/ai-pose-gallery-zh/tree/a74be33039a300bcb4fc6286f5e8ee12cd2d7a28), inspected README, LICENSE and type schema on 2026-12-30. Reported four libraries: 1,000 character sheets, 1,439 pose records, 3,224 clothing records, 1,499 portrait records (7,162 total), white-model/depth pairs and multiple views, two composition modes, character-sheet editor, generation history/queue, multilingual UI, Remote MCP and ComfyUI. Counts are upstream-reported, not independently counted. MIT covers application code, not images/data; separate source rights and reference-only restrictions apply. Do not import or redistribute reference images/data wholesale. Code reuse requires retaining applicable notice and auditing dependencies; this initial slice is original code.
-- [EIDOS / Eidosbox](https://eidosbox.work/), directly inspected live: More → default view → Explore, panned the card field, selected a card, observed centered detail with linked related cards; selected a neighbor and saw the focus transfer. The value is spatial browsing and progressive context, not the exact styling / logo / source. Our proposal uses images and explicit relationships appropriate to character design.
+## Design and asset boundaries
+
+Explore lets users move between related items while keeping the selected character in view. The workbench combines approved assets into a recipe and records the role and source of each item.
+
+Keep design research outside the repository. Check the rights to code, images and data separately. Permission to reuse code does not grant permission to import or redistribute the associated content. Preserve all required notices and review dependencies before reuse.
 
 ## Architecture and backlog
-| Area | Upstream pattern | EIDOMA target |
-|---|---|---|
-| Character | reference sheets | fixed identity, five core characters + approved future characters; A close-up 68 / B passport / C portrait / D four-view and QA with current principles |
-| Pose | grouped action and five angles with depth | standing, sitting, walking, gesture, motion-ready states; neutral original rigs, verified angles and actual depth later |
-| Wardrobe | categories, garment tags, source, views | 19 canonical categories, existing approved outfit IDs, flat/ghost mannequin breakdown, accessories and material, transparent source, variants and revision lineage |
-| Portrait | hairstyle/face gallery | identity-locked expression, hairstyle and portrait reference; never blend a different identity inadvertently |
-| Scene | not a primary upstream library | furniture, props, environments, gaze, task state, motion (own extension) |
-| Browse | filters, search, detail | grid and panning Explore; focus node, typed links, related items, back trail, zoom, keyboard/reduced motion |
-| Recipe | portrait+outfit+pose or sheet+pose | two intentional modes (new character vs locked character), scene + expression, source provenance, immutable character ID, reference roles and per-target edit |
-| Studio | sheet editor, provider integration, history | approval before transparent render, generation adapters, retry/cancel, local drafts, QA1–3 gates, export manifest |
-| Agent access | remote MCP & ComfyUI | extend existing stdio MCP without breaking tools; later remote read-only MCP with rights-filtered search/get/compose, local ComfyUI adapter only after validation |
-| Interoperability | multilingual | Chinese/English first, portable localized metadata; future Muse/Dot/Work pet, AR and spatial runtime as distinct modules |
+| Area | EIDOMA target |
+|---|---|
+| Character | fixed identity, five core characters + approved future characters; A close-up 68 / B passport / C portrait / D four-view and QA with current principles |
+| Pose | standing, sitting, walking, gesture, motion-ready states; neutral original rigs, verified angles and actual depth later |
+| Wardrobe | 19 canonical categories, existing approved outfit IDs, flat/ghost mannequin breakdown, accessories and material, transparent source, variants and revision lineage |
+| Portrait | identity-locked expression, hairstyle and portrait reference; never blend a different identity inadvertently |
+| Scene | furniture, props, environments, gaze, task state, motion |
+| Browse | grid and panning Explore; focus node, typed links, related items, back trail, zoom, keyboard/reduced motion |
+| Recipe | two intentional modes (new character vs locked character), scene + expression, source provenance, immutable character ID, reference roles and per-target edit |
+| Studio | approval before transparent render, generation adapters, retry/cancel, local drafts, QA1–3 gates, export manifest |
+| Agent access | extend existing stdio MCP without breaking tools; later remote read-only MCP with rights-filtered search/get/compose, local ComfyUI adapter only after validation |
+| Interoperability | Chinese/English first, portable localized metadata; future Muse/Dot/Work pet, AR and spatial runtime as distinct modules |
 
 ## Data contract
 Stable ID, type, title and localized tags, asset path/checksum, approval status, reference version, rights/provenance, typed relations, preview/alpha metadata, canonical character ID, wardrobe category, QA results. A reference-only asset is not an exportable licensed asset. Approved identity cannot be silently overwritten. Selected pose, outfit, expression and scene are separate roles; export a recipe snapshot including source IDs, paths, model/version if used, constraints and approval state, never include credentials. Use existing principles as the sole canonical source; derive display metadata from them, do not duplicate authoritative measurements. All generated output stays draft until the user-approved QA workflow passes; no automated posting or character activation in the workbench.
@@ -36,7 +38,7 @@ Stable ID, type, title and localized tags, asset path/checksum, approval status,
 3. Complete searchable, filterable multidimensional libraries, tagged graph with explainable relation reason, actual full-view poses/depth, garment breakdowns and scene/prop entries.
 4. Both recipe modes, local upload/paste, character lock, structured prompts and provider adapter; no paid calls by default; result history, queue, resume/cancel, alpha QA and revision proof.
 5. MCP read-only discovery tools and recipe export with contract tests; ComfyUI workflow integration with native result evidence; signed-off license provenance.
-6. Compare against upstream feature checklist; do not call a static mockup a complete workbench. Main remains untouched; rebase or merge explicitly after approval and test.
+6. Verify the implemented features against the acceptance criteria above. Record any gaps between the prototype and the planned workbench. Keep main unchanged until approval and testing.
 
 ## Handoff
 Base main: `31f04f6ecad777131ac65f8d104f01273233af79` (PRINCIPLES 1–35; retain latest rules). Brand work remains in `feat/eidoma-brand` at observed `739f2833e869b55890f31f6b2e20b50b239fef9f`, which diverged and contains only principles 1–34; do not use it to downgrade canon. Read README, SKILL and PRINCIPLES from this branch, this spec, and studio sources before proceeding; do not change existing assets or interpret preview crops as fresh approved canon. First operational QA gate is the full browser test of the 22-item prototype and refining the spatial UX.
