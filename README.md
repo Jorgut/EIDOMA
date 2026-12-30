@@ -1,3 +1,25 @@
+# EIDOMA — Web V1 design preview
+
+EIDOMA is a cross-platform design system for consistent, embodied AI characters. We are exploring a spatial interface for discovering characters, outfits, poses and their relationships.
+
+**Design concept · work in progress · December 2026.** These two boards use existing character assets. They are visual concepts, not screenshots of a shipped 3D editor.
+
+## Explore · spatial discovery
+
+![EIDOMA Explore concept](docs/eidoma-web-v1-preview/Explore.png)
+
+## Focus · related looks and portraits
+
+![EIDOMA Focus concept](docs/eidoma-web-v1-preview/Focus.png)
+
+## Roadmap
+
+The standalone Explore prototype is available in this repository. Character Studio, real-time 3D wardrobe editing and MCP creative workflows are future development goals, not released functionality. The existing MCP supports inventory, validation and asset export. See [Explore prototype](site/explore/README.md) and [MCP tools](mcp/README.md).
+
+The existing license remains unchanged. The concept images and character brand assets are distinct from a future software-only release.
+
+---
+
 # muse-persona
 
 Design a consistent Muse character and wardrobe: four-view character sheets, height alignment, model pages, normal clothing taxonomy, four-style outfit generation (3D / realistic / pixel / anime, true transparent), and mood-based daily outfit self-selection.
