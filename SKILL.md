@@ -1,9 +1,11 @@
 ---
 name: muse_persona
-description: Give your Muse a character and wardrobe — four-view character sheet, model pages, 19 outfit categories, four-style transparent outfits, daily mood outfit selection.
+description: EIDOMA (formerly Muse Persona) — consistent character identity, reference sheets, portrait and wardrobe workflows, transparent assets, and visual QA.
 ---
 
-# Character Wardrobe Iteration
+# EIDOMA — Character Wardrobe Iteration
+
+EIDOMA is the public project name; `muse_persona` remains the existing skill identifier for compatibility. Read [PRINCIPLES.md](PRINCIPLES.md) as the current canonical production specification before each task. If older procedural wording below conflicts with the latest principles, follow the current principles. The brand foundation is documented in [docs/EIDOMA_BRAND.md](docs/EIDOMA_BRAND.md).
 
 ## Start from the settled principles and the exact source
 
