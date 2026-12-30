@@ -6,6 +6,8 @@ def uri(path):
  f=P/path;mt='image/svg+xml' if f.suffix=='.svg' else 'image/webp';return 'data:'+mt+';base64,'+base64.b64encode(f.read_bytes()).decode()
 data=json.loads((P/'data.json').read_text())
 for n in data['nodes']:
+ if n['asset'] and n['type']=='outfit':
+  n['detail']=uri(P.parents[1]/'examples'/'outfits'/Path(n['asset']).name)
  if n['asset']:n['asset']=uri(n['asset'])
 html=(P/'index.html').read_text().replace('<link rel="stylesheet" href="style.css">','<style>'+ (P/'style.css').read_text() +'</style>').replace('assets/eidoma-mark.svg',uri('assets/eidoma-mark.svg'))
 js=(P/'app.js').read_text()
