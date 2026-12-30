@@ -4,7 +4,7 @@
 
 EIDOMA (formerly Muse Persona) is a cross-platform design system for consistent, embodied AI characters: canonical character identity, wardrobe and appearance, animated avatars, and future desktop and spatial companions. The current Muse workflow supports four-view sheets, portrait standards, height alignment, model pages, 19 clothing categories, transparent outfit assets, and mood-based outfit selection.
 
-Read the [brand foundation and migration scope](docs/EIDOMA_BRAND.md). The latest [PRINCIPLES.md](PRINCIPLES.md) is the canonical production specification; earlier skill language is retained for compatibility where it does not conflict with current principles.
+Read the [brand foundation and migration scope](docs/EIDOMA_BRAND.md). The approved Dasha C · GRAPHIC mark, editable SVGs and resolution proof are in the [brand assets](assets/brand/eidoma/dasha-c-graphic/README.md). The latest [PRINCIPLES.md](PRINCIPLES.md) is the canonical production specification; earlier skill language is retained for compatibility where it does not conflict with current principles.
 
 ## Use
 1. Give SKILL.md to your Muse as a custom skill.
