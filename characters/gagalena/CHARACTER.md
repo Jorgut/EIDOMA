@@ -39,8 +39,11 @@
 - C 肖像 候选：[`core/C/Gagalena-C-portrait-1408x1760-white.png`](core/C/Gagalena-C-portrait-1408x1760-white.png)
 - D 四视图 候选：[`core/D/Gagalena-D-four-view-2224x1406-white.png`](core/D/Gagalena-D-four-view-2224x1406-white.png)
 - ABCD 拼图：[`core/contact/Gagalena-ABCD-contact-sheet.png`](core/contact/Gagalena-ABCD-contact-sheet.png)
-- E/F/G 扩展候选：[`core/`](core/)（E 缺 left90；G 为 v01）
+- E 头部多角度：7 格齐全，含 [`core/E/Gagalena-E-head-left90.webp`](core/E/Gagalena-E-head-left90.webp)；拼图 [`core/E/Gagalena-E-head-contact.jpg`](core/E/Gagalena-E-head-contact.jpg)
+- F 六表情与 EFG 拼图：[`core/`](core/)
+- G 全身 3/4 当前候选：[`core/G/gagalena-G-full-3q-v04-white.png`](core/G/gagalena-G-full-3q-v04-white.png)（方向已改正；约 6.62 头身，目标约 7.5）
 - QA 与残差：[`core/QA.md`](core/QA.md)
+- E 命名待核对：本组按角色自身转向；分支决策稿的 `left45` 指相机在角色左前方
 - 身高对位：身高待定，且未定版，暂不加入对位图
 - 衣橱模特页：待基础四视图定稿后再加
 - 跨角色只可借衣服，不借脸、身高、体型（原则 26）
