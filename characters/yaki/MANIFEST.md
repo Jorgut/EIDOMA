@@ -5,7 +5,7 @@ Misha 授权公开。originals=Masha 原件（已确认）；review-v1=A–G 待
 | 路径 | 字节 | SHA-256 |
 |---|---|---|
 | characters/yaki/originals/yaki-final.webp | 22128 | 51afcafa0da0a16d4259ece7b599b900aeabb8ac05a5f51c8385ae489220fe60 |
-| characters/yaki/originals/yaki-four-view.webp | 859683 | 82d3e99a6c1c6f57f903d0488ec4e5a037dc2b7452115e5f71769d0f7a69a7d8 |
+| characters/yaki/originals/yaki-four-view.png | 859683 | 82d3e99a6c1c6f57f903d0488ec4e5a037dc2b7452115e5f71769d0f7a69a7d8 |
 | characters/yaki/originals/yaki-overlay.webp | 212026 | a9c9614a3956460bf4ff8b3475e44378631615e8438b0c985047f5b55df1aacb |
 | characters/yaki/review-v1/yaki-A-closeup68-v1.webp | 162770 | 7ae5026998e0859e057a586b4f5db2bff4ed38c3a7ee374f617c067d31c0bb65 |
 | characters/yaki/review-v1/yaki-B-id-passport-v1.webp | 119452 | 75b6cb531493de4400550499587eadd67d054258ce68d0ab9b5b8ef4182d3125 |
@@ -28,3 +28,5 @@ Misha 授权公开。originals=Masha 原件（已确认）；review-v1=A–G 待
 | characters/yaki/review-v1/yaki-F-06-alert-v1.webp | 100810 | b24d6f5c6d06231ddc54d9dd958049d99fb3a7cadf1d4138b92953bb78e3848f |
 | characters/yaki/review-v1/yaki-F-six-expressions-contact-v1.webp | 282338 | d68bf4e293afd633892e53775bb804f12f9c930cf65e53ffdf8130729b805287 |
 | characters/yaki/review-v1/yaki-G-fullbody-34-v1.webp | 333426 | 73438e7e5a59f4615de9b6edc8be1eb54384c20646875a6ac9682a77f1287f08 |
+
+原件中的 `yaki-four-view.webp` 实际为 PNG，按文件格式保存为 `yaki-four-view.png`，未转码。字节数与 SHA-256 保持不变。
