@@ -1,0 +1,1952 @@
+{
+  "meta": {
+    "snapshot_head": "ecfcf83bfbf2155ab43229d831ee278569d1e64b",
+    "note": "Batch supplement from retained batch ledgers; unknown left blank. asset_present in snapshot = storage reference present in formal wardrobe export, not file-read verification (asset_sha256 blank). Pose variants 1159-1163 are separate wardrobe entries variant_of 1158, counted in snapshot total; count separately for outfit-set counts. #305 successor is #1054."
+  },
+  "rows": [
+    {
+      "batch": "dasha34",
+      "batch_seq": "01",
+      "wardrobe_id": "1015",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "02",
+      "wardrobe_id": "1016",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "03",
+      "wardrobe_id": "1018",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "04",
+      "wardrobe_id": "1146",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "05",
+      "wardrobe_id": "1019",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "06",
+      "wardrobe_id": "1020",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "07",
+      "wardrobe_id": "1021",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "08",
+      "wardrobe_id": "1022",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "09",
+      "wardrobe_id": "1025",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "10",
+      "wardrobe_id": "1026",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "11",
+      "wardrobe_id": "1027",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "12",
+      "wardrobe_id": "1028",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "13",
+      "wardrobe_id": "1030",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "14",
+      "wardrobe_id": "1032",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "15",
+      "wardrobe_id": "1033",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "16",
+      "wardrobe_id": "1034",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "16B",
+      "wardrobe_id": "1035",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "17",
+      "wardrobe_id": "1037",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "17B",
+      "wardrobe_id": "1041",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "18",
+      "wardrobe_id": "1043",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "18B",
+      "wardrobe_id": "1044",
+      "status_in_snapshot": "current",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "19",
+      "wardrobe_id": "1046",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "20",
+      "wardrobe_id": "1048",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "21",
+      "wardrobe_id": "1050",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "22",
+      "wardrobe_id": "1051",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "23",
+      "wardrobe_id": "1052",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "23B",
+      "wardrobe_id": "1053",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "24",
+      "wardrobe_id": "1057",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "25",
+      "wardrobe_id": "1061",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "26",
+      "wardrobe_id": "1066",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "27",
+      "wardrobe_id": "1067",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "28",
+      "wardrobe_id": "1071",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "29",
+      "wardrobe_id": "1072",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "30",
+      "wardrobe_id": "1073",
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "09-option1",
+      "wardrobe_id": 1024,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1025,
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "17B-option1",
+      "wardrobe_id": 1039,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1041,
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "18-option1",
+      "wardrobe_id": 1042,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1043,
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "21-option1",
+      "wardrobe_id": 1049,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1050,
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "26-option1",
+      "wardrobe_id": 1064,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1066,
+      "recolor": ""
+    },
+    {
+      "batch": "dasha34",
+      "batch_seq": "28-option1",
+      "wardrobe_id": 1070,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1071,
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-01",
+      "wardrobe_id": 1075,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-02",
+      "wardrobe_id": 1076,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-03",
+      "wardrobe_id": 1078,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-04",
+      "wardrobe_id": 1081,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-05",
+      "wardrobe_id": 1084,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-06",
+      "wardrobe_id": 1085,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-07",
+      "wardrobe_id": 1086,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-08",
+      "wardrobe_id": 1088,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-09",
+      "wardrobe_id": 1091,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-10",
+      "wardrobe_id": 1094,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-11",
+      "wardrobe_id": 1097,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-12",
+      "wardrobe_id": 1098,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over9-02",
+      "wardrobe_id": 1101,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": "yes"
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over10-02",
+      "wardrobe_id": 1102,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": "yes"
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over10-04",
+      "wardrobe_id": 1103,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": "yes"
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over3-02",
+      "wardrobe_id": 1104,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": "yes"
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over4-04",
+      "wardrobe_id": 1105,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": "yes"
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over6-01",
+      "wardrobe_id": 1106,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": "yes"
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over7-04",
+      "wardrobe_id": 1143,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": "yes"
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over8-01",
+      "wardrobe_id": 1108,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": "yes"
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over8-04",
+      "wardrobe_id": 1109,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": "yes"
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over6-03",
+      "wardrobe_id": 1110,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": "yes"
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over6-04",
+      "wardrobe_id": 1111,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": "yes"
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over7-02",
+      "wardrobe_id": 1112,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": "yes"
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "sexy-01",
+      "wardrobe_id": 1113,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "sexy-02",
+      "wardrobe_id": 1114,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "sexy-03",
+      "wardrobe_id": 1115,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "sexy-04",
+      "wardrobe_id": 1116,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over2-01",
+      "wardrobe_id": 1117,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over2-02",
+      "wardrobe_id": 1148,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over8-03",
+      "wardrobe_id": 1150,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over3-01",
+      "wardrobe_id": 1149,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over3-03",
+      "wardrobe_id": 1121,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over3-04",
+      "wardrobe_id": 1122,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over5-01",
+      "wardrobe_id": 1123,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over5-02",
+      "wardrobe_id": 1147,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-13",
+      "wardrobe_id": 1125,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-14",
+      "wardrobe_id": 1126,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-15",
+      "wardrobe_id": 1127,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-16",
+      "wardrobe_id": 1128,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over-03",
+      "wardrobe_id": 1129,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over-04",
+      "wardrobe_id": 1130,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over2-03",
+      "wardrobe_id": 1131,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over2-04",
+      "wardrobe_id": 1132,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over4-01",
+      "wardrobe_id": 1133,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over4-02",
+      "wardrobe_id": 1134,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over4-03",
+      "wardrobe_id": 1135,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over7-01",
+      "wardrobe_id": 1144,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over5-03",
+      "wardrobe_id": 1137,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over5-04",
+      "wardrobe_id": 1138,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over6-02",
+      "wardrobe_id": 1139,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over9-01",
+      "wardrobe_id": 1140,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over10-01",
+      "wardrobe_id": 1141,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over10-03",
+      "wardrobe_id": 1145,
+      "status_in_snapshot": "ready",
+      "relation": "stored_as",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-01-option1",
+      "wardrobe_id": 1074,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1075,
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-10-option1",
+      "wardrobe_id": 1092,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1094,
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-11-option1",
+      "wardrobe_id": 1095,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1097,
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "katrina-adult-12-option1",
+      "wardrobe_id": 1096,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1098,
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over7-04-option1",
+      "wardrobe_id": 1107,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1143,
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over7-01-option1",
+      "wardrobe_id": 1136,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1144,
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over10-03-option1",
+      "wardrobe_id": 1142,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1145,
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over5-02-option1",
+      "wardrobe_id": 1124,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1147,
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over2-02-option1",
+      "wardrobe_id": 1118,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1148,
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over3-01-option1",
+      "wardrobe_id": 1120,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1149,
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over8-03-option1",
+      "wardrobe_id": 1119,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1150,
+      "recolor": ""
+    },
+    {
+      "batch": "katrina54",
+      "batch_seq": "over8-03-variant",
+      "wardrobe_id": 1151,
+      "status_in_snapshot": "ready",
+      "relation": "variant_of",
+      "related_id": 1150,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 74,
+      "wardrobe_id": 74,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 993,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 74,
+      "wardrobe_id": 993,
+      "status_in_snapshot": "archived",
+      "relation": "supersedes",
+      "related_id": 74,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 76,
+      "wardrobe_id": 76,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 994,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 76,
+      "wardrobe_id": 994,
+      "status_in_snapshot": "archived",
+      "relation": "supersedes",
+      "related_id": 76,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 143,
+      "wardrobe_id": 143,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 995,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 143,
+      "wardrobe_id": 995,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 143,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 147,
+      "wardrobe_id": 147,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1005,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 147,
+      "wardrobe_id": 1005,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 147,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 180,
+      "wardrobe_id": 180,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1008,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 180,
+      "wardrobe_id": 1008,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 180,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 182,
+      "wardrobe_id": 182,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1007,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 182,
+      "wardrobe_id": 1007,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 182,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 190,
+      "wardrobe_id": 190,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1011,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 190,
+      "wardrobe_id": 1011,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 190,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 210,
+      "wardrobe_id": 210,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1017,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 210,
+      "wardrobe_id": 1017,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 210,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 304,
+      "wardrobe_id": 304,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1031,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 304,
+      "wardrobe_id": 1031,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 304,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 305,
+      "wardrobe_id": 305,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1054,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 305,
+      "wardrobe_id": 1054,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 305,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 306,
+      "wardrobe_id": 306,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1036,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 306,
+      "wardrobe_id": 1036,
+      "status_in_snapshot": "archived",
+      "relation": "supersedes",
+      "related_id": 306,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 345,
+      "wardrobe_id": 345,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1047,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 345,
+      "wardrobe_id": 1047,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 345,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 350,
+      "wardrobe_id": 350,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1056,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 350,
+      "wardrobe_id": 1056,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 350,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 359,
+      "wardrobe_id": 359,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1062,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 359,
+      "wardrobe_id": 1062,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 359,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 392,
+      "wardrobe_id": 392,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1069,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 392,
+      "wardrobe_id": 1069,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 392,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 404,
+      "wardrobe_id": 404,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1079,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 404,
+      "wardrobe_id": 1079,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 404,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 417,
+      "wardrobe_id": 417,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1082,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 417,
+      "wardrobe_id": 1082,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 417,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 423,
+      "wardrobe_id": 423,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1083,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 423,
+      "wardrobe_id": 1083,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 423,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 430,
+      "wardrobe_id": 430,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1089,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 430,
+      "wardrobe_id": 1089,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 430,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 437,
+      "wardrobe_id": 437,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1090,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 437,
+      "wardrobe_id": 1090,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 437,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 441,
+      "wardrobe_id": 441,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1093,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 441,
+      "wardrobe_id": 1093,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 441,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 443,
+      "wardrobe_id": 443,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1100,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 443,
+      "wardrobe_id": 1100,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 443,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 454,
+      "wardrobe_id": 454,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1153,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 454,
+      "wardrobe_id": 1153,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 454,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 463,
+      "wardrobe_id": 463,
+      "status_in_snapshot": "archived",
+      "relation": "superseded_by",
+      "related_id": 1155,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 463,
+      "wardrobe_id": 1155,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 463,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 443,
+      "wardrobe_id": 1099,
+      "status_in_snapshot": "ready",
+      "relation": "variant_of",
+      "related_id": 1100,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 363,
+      "wardrobe_id": 363,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 363,
+      "wardrobe_id": 1065,
+      "status_in_snapshot": "ready",
+      "relation": "variant_of",
+      "related_id": 363,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 454,
+      "wardrobe_id": 1157,
+      "status_in_snapshot": "ready",
+      "relation": "variant_of",
+      "related_id": 1153,
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 161,
+      "wardrobe_id": 161,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 165,
+      "wardrobe_id": 165,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 178,
+      "wardrobe_id": 178,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 179,
+      "wardrobe_id": 179,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 186,
+      "wardrobe_id": 186,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 189,
+      "wardrobe_id": 189,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 192,
+      "wardrobe_id": 192,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 284,
+      "wardrobe_id": 284,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 327,
+      "wardrobe_id": 327,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 331,
+      "wardrobe_id": 331,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 347,
+      "wardrobe_id": 347,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 403,
+      "wardrobe_id": 403,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 405,
+      "wardrobe_id": 405,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 409,
+      "wardrobe_id": 409,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 466,
+      "wardrobe_id": 466,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 468,
+      "wardrobe_id": 468,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 469,
+      "wardrobe_id": 469,
+      "status_in_snapshot": "ready",
+      "relation": "retained_original",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 517,
+      "wardrobe_id": 517,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 524,
+      "wardrobe_id": 524,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 534,
+      "wardrobe_id": 534,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 536,
+      "wardrobe_id": 536,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 615,
+      "wardrobe_id": 615,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 766,
+      "wardrobe_id": 766,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 883,
+      "wardrobe_id": 883,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 884,
+      "wardrobe_id": 884,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 885,
+      "wardrobe_id": 885,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 891,
+      "wardrobe_id": 891,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 892,
+      "wardrobe_id": 892,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 895,
+      "wardrobe_id": 895,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 901,
+      "wardrobe_id": 901,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 913,
+      "wardrobe_id": 913,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 914,
+      "wardrobe_id": 914,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 915,
+      "wardrobe_id": 915,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 916,
+      "wardrobe_id": 916,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 917,
+      "wardrobe_id": 917,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 918,
+      "wardrobe_id": 918,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 924,
+      "wardrobe_id": 924,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 925,
+      "wardrobe_id": 925,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 933,
+      "wardrobe_id": 933,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 941,
+      "wardrobe_id": 941,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 951,
+      "wardrobe_id": 951,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 952,
+      "wardrobe_id": 952,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 961,
+      "wardrobe_id": 961,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 964,
+      "wardrobe_id": 964,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 968,
+      "wardrobe_id": 968,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 977,
+      "wardrobe_id": 977,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 978,
+      "wardrobe_id": 978,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 982,
+      "wardrobe_id": 982,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 983,
+      "wardrobe_id": 983,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 984,
+      "wardrobe_id": 984,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 988,
+      "wardrobe_id": 988,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "redo86",
+      "batch_seq": 992,
+      "wardrobe_id": 992,
+      "status_in_snapshot": "ready",
+      "relation": "pending_redo",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "pose-variants-1158",
+      "batch_seq": 1158,
+      "wardrobe_id": 1158,
+      "status_in_snapshot": "ready",
+      "relation": "base",
+      "related_id": "",
+      "recolor": ""
+    },
+    {
+      "batch": "pose-variants-1158",
+      "batch_seq": 1159,
+      "wardrobe_id": 1159,
+      "status_in_snapshot": "archived",
+      "relation": "variant_of",
+      "related_id": 1158,
+      "recolor": ""
+    },
+    {
+      "batch": "pose-variants-1158",
+      "batch_seq": 1160,
+      "wardrobe_id": 1160,
+      "status_in_snapshot": "ready",
+      "relation": "variant_of",
+      "related_id": 1158,
+      "recolor": ""
+    },
+    {
+      "batch": "pose-variants-1158",
+      "batch_seq": 1161,
+      "wardrobe_id": 1161,
+      "status_in_snapshot": "archived",
+      "relation": "variant_of",
+      "related_id": 1158,
+      "recolor": ""
+    },
+    {
+      "batch": "pose-variants-1158",
+      "batch_seq": 1162,
+      "wardrobe_id": 1162,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 1159,
+      "recolor": ""
+    },
+    {
+      "batch": "pose-variants-1158",
+      "batch_seq": 1163,
+      "wardrobe_id": 1163,
+      "status_in_snapshot": "ready",
+      "relation": "supersedes",
+      "related_id": 1161,
+      "recolor": ""
+    }
+  ]
+}
