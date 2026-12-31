@@ -32,3 +32,9 @@ Every character must complete A close-up 68 / B ID passport / C portrait / D fou
 | Platform | Status | Record |
 | --- | --- | --- |
 | Grok Bot | Partially verified (2026-12-31) | [examples/platform-verification/grok-bot/](examples/platform-verification/grok-bot/) |
+
+## Character drafts
+
+| Character | Status | File |
+| --- | --- | --- |
+| Gagalena | Draft / unfinalized; height pending; not on the height chart | [characters/gagalena/CHARACTER.md](characters/gagalena/CHARACTER.md) |

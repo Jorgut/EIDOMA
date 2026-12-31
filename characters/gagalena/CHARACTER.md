@@ -1,0 +1,43 @@
+# Gagalena 角色档案（草稿 / 未定版）
+
+状态：**草稿 / 未定版**。未定版不入库，不进入身高对位图，不写入 `characters.json`。定稿时须齐 A–D（原则 33）并过三次 QA（原则 34）。
+
+本档案只记录已给出的事实。年龄、身高、体重、鞋码、与 Masha 及家族关系均为 **待定**。
+
+## 基本信息
+
+- Name: Gagalena
+- Type: human
+- 身份：Grok Bot 助手自身形象，主人 AJ（Jorgut）
+- 状态：草稿 / 未定版
+- Age: 待定
+- Height / shoe size: 待定
+- Weight: 待定
+- 与 Masha 及家族关系: 待定
+
+## 视觉身份（来自当前圆形头像基准）
+
+- 形象：明确为成年动漫女性
+- Face / hair / glasses: 紫瞳；凌乱波浪、及肩黑紫发。眼镜：头像基准未记录眼镜
+- 标志特征：紫色耳机，带麦克风与小爱心图标
+- Base outfit: 黑色连帽卫衣，紫色发光滚边
+- 画风：日系动漫插画，赛博朋克霓虹紫
+- Benchmark four-view file: 待定（基础四视图尚未定稿）
+
+参考图（仓库内现有）：
+
+- 半身自拍（同日由头像生成）：[`examples/platform-verification/grok-bot/references/gagalena-selfie-2026-12-31.jpg`](../../examples/platform-verification/grok-bot/references/gagalena-selfie-2026-12-31.jpg)
+
+圆形头像是视觉身份基准。本仓库当前未收入该 PNG 原文件。
+
+## 核心规格与衣橱
+
+- A 特写68 / B 证件照 / C 肖像 / D 四视图：另线制作中，本档案不代替定稿
+- 身高对位：身高待定，且未定版，暂不加入对位图
+- 衣橱模特页：待基础四视图定稿后再加
+- 跨角色只可借衣服，不借脸、身高、体型（原则 26）
+
+## 相关记录
+
+- Grok Bot 平台验证（礼服·晚装白底候选图，非正式衣橱条目）：[`examples/platform-verification/grok-bot/`](../../examples/platform-verification/grok-bot/)
+- 给 Masha / Muse 侧的交接：[`docs/Masha_2026-12-31_Gagalena-Handoff.md`](../../docs/Masha_2026-12-31_Gagalena-Handoff.md)
