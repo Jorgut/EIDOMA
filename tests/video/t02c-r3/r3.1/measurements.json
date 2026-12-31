@@ -1,0 +1,32 @@
+{
+  "sha256": "c4743a94bcd496be6620d7322522518b7db48c4756c2861314cc52d655c46989",
+  "video": {
+    "codec": "h264",
+    "size": [
+      1080,
+      1920
+    ],
+    "rate_fps": 30,
+    "start_pts": 0,
+    "duration_ms": 9400,
+    "decoded_frames": 282,
+    "unique_frames": 282,
+    "uniform_pts": true,
+    "pixel_format": "yuv420p"
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "start_pts": 0,
+    "duration_ms": 9400,
+    "peak_time_s": 2.34373,
+    "peak_dbfs": -5.7
+  },
+  "f000_rgb_psnr_db": 40.85,
+  "f000_rgb_mae_8bit": {
+    "head": 1.918,
+    "dress": 1.398,
+    "shoes": 2.093
+  }
+}

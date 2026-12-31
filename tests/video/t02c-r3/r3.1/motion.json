@@ -1,0 +1,58 @@
+{
+  "red_rim_by_y": {
+    "1080": {
+      "outermost_fx": [
+        136,
+        132
+      ],
+      "half_return_f": 144,
+      "innermost_fx": [
+        156,
+        276
+      ],
+      "next_outward_fx": [
+        170,
+        244
+      ],
+      "return_px": 144,
+      "rebound_px": 32,
+      "max_step_px": 14
+    },
+    "1120": {
+      "outermost_fx": [
+        137,
+        122
+      ],
+      "half_return_f": 145,
+      "innermost_fx": [
+        159,
+        250
+      ],
+      "next_outward_fx": [
+        173,
+        225
+      ],
+      "return_px": 128,
+      "rebound_px": 25,
+      "max_step_px": 13
+    },
+    "1170": {
+      "outermost_fx": [
+        139,
+        121
+      ],
+      "half_return_f": 146,
+      "innermost_fx": [
+        165,
+        217
+      ],
+      "next_outward_fx": [
+        176,
+        207
+      ],
+      "return_px": 96,
+      "rebound_px": 10,
+      "max_step_px": 10
+    }
+  }
+}
