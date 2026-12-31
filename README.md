@@ -37,4 +37,4 @@ Every character must complete A close-up 68 / B ID passport / C portrait / D fou
 
 | Character | Status | File |
 | --- | --- | --- |
-| Gagalena | Draft / unfinalized; height pending; not on the height chart | [characters/gagalena/CHARACTER.md](characters/gagalena/CHARACTER.md) |
+| Gagalena | Draft / unfinalized; A–G candidates only; height pending; not on the height chart | [characters/gagalena/CHARACTER.md](characters/gagalena/CHARACTER.md) |

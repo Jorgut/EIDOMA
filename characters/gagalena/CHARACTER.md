@@ -22,7 +22,7 @@
 - 标志特征：紫色耳机，带麦克风与小爱心图标
 - Base outfit: 黑色连帽卫衣，紫色发光滚边
 - 画风：日系动漫插画，赛博朋克霓虹紫
-- Benchmark four-view file: 待定（基础四视图尚未定稿）
+- Benchmark four-view file: 待定。D 四视图候选见 [`core/D/Gagalena-D-four-view-2224x1406-white.png`](core/D/Gagalena-D-four-view-2224x1406-white.png)，尚未定稿
 
 参考图（仓库内现有）：
 
@@ -32,7 +32,15 @@
 
 ## 核心规格与衣橱
 
-- A 特写68 / B 证件照 / C 肖像 / D 四视图：另线制作中，本档案不代替定稿
+状态仍为 **草稿 / 候选**，不是定版。
+
+- A 特写68 候选：[`core/A/Gagalena-A-closeup68-1000x1500-white.png`](core/A/Gagalena-A-closeup68-1000x1500-white.png)
+- B 证件照 候选：[`core/B/Gagalena-B-id-1050x1470-white.png`](core/B/Gagalena-B-id-1050x1470-white.png)
+- C 肖像 候选：[`core/C/Gagalena-C-portrait-1408x1760-white.png`](core/C/Gagalena-C-portrait-1408x1760-white.png)
+- D 四视图 候选：[`core/D/Gagalena-D-four-view-2224x1406-white.png`](core/D/Gagalena-D-four-view-2224x1406-white.png)
+- ABCD 拼图：[`core/contact/Gagalena-ABCD-contact-sheet.png`](core/contact/Gagalena-ABCD-contact-sheet.png)
+- E/F/G 扩展候选：[`core/`](core/)（E 缺 left90；G 为 v01）
+- QA 与残差：[`core/QA.md`](core/QA.md)
 - 身高对位：身高待定，且未定版，暂不加入对位图
 - 衣橱模特页：待基础四视图定稿后再加
 - 跨角色只可借衣服，不借脸、身高、体型（原则 26）
