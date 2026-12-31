@@ -26,3 +26,9 @@ Every character must complete A close-up 68 / B ID passport / C portrait / D fou
 ![C portrait](examples/core5-latest/C-portrait-labeled-contact.jpg)
 ![D four-view](examples/core5-latest/D-four-view-contact.jpg)
 ![Height alignment 841](examples/core5-latest/height-841.webp)
+
+## Platform verification
+
+| Platform | Status | Record |
+| --- | --- | --- |
+| Grok Bot | Partially verified (2026-12-31) | [examples/platform-verification/grok-bot/](examples/platform-verification/grok-bot/) |
