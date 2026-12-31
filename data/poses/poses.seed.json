@@ -1,0 +1,1698 @@
+{
+  "version": 1,
+  "count": 36,
+  "poses": [
+    {
+      "id": "pose_full_standing_001",
+      "scope": "full",
+      "category": "standing",
+      "name_zh": "站立扶腰",
+      "name_en": "standing contrapposto",
+      "prompt_zh": "通用人偶线稿姿势：站立扶腰，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, standing contrapposto, one hand on hip, three-quarter turn, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "standing"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_standing_002",
+      "scope": "full",
+      "category": "standing",
+      "name_zh": "回眸站姿",
+      "name_en": "standing looking back over shoulder",
+      "prompt_zh": "通用人偶线稿姿势：回眸站姿，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, standing looking back over shoulder, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "standing"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_standing_003",
+      "scope": "full",
+      "category": "standing",
+      "name_zh": "双手叉腰",
+      "name_en": "standing hands on hips",
+      "prompt_zh": "通用人偶线稿姿势：双手叉腰，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, standing hands on hips, confident, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "standing"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_standing_004",
+      "scope": "full",
+      "category": "standing",
+      "name_zh": "扶颈站姿",
+      "name_en": "standing one hand behind neck",
+      "prompt_zh": "通用人偶线稿姿势：扶颈站姿，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, standing one hand behind neck, elbow out, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "standing"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_sitting_005",
+      "scope": "full",
+      "category": "sitting",
+      "name_zh": "靠坐屈膝",
+      "name_en": "leaning-back floor sit",
+      "prompt_zh": "通用人偶线稿姿势：靠坐屈膝，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, leaning-back floor sit, one knee up, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "sitting"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_sitting_006",
+      "scope": "full",
+      "category": "sitting",
+      "name_zh": "托腮坐姿",
+      "name_en": "seated chin resting on hand",
+      "prompt_zh": "通用人偶线稿姿势：托腮坐姿，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, seated chin resting on hand, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "sitting"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_sitting_007",
+      "scope": "full",
+      "category": "sitting",
+      "name_zh": "抱膝坐姿",
+      "name_en": "seated hugging knees",
+      "prompt_zh": "通用人偶线稿姿势：抱膝坐姿，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, seated hugging knees, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "sitting"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_kneeling_008",
+      "scope": "full",
+      "category": "kneeling",
+      "name_zh": "单膝跪地",
+      "name_en": "one knee down kneeling",
+      "prompt_zh": "通用人偶线稿姿势：单膝跪地，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, one knee down kneeling, upright torso, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "kneeling"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_kneeling_009",
+      "scope": "full",
+      "category": "kneeling",
+      "name_zh": "跪姿回望",
+      "name_en": "kneeling looking back over shoulder",
+      "prompt_zh": "通用人偶线稿姿势：跪姿回望，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, kneeling looking back over shoulder, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "kneeling"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_kneeling_010",
+      "scope": "full",
+      "category": "kneeling",
+      "name_zh": "双膝跪坐",
+      "name_en": "both knees kneeling sit",
+      "prompt_zh": "通用人偶线稿姿势：双膝跪坐，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, both knees kneeling sit, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "kneeling"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_side_sit_011",
+      "scope": "full",
+      "category": "side_sit",
+      "name_zh": "侧坐伸腿",
+      "name_en": "side sit",
+      "prompt_zh": "通用人偶线稿姿势：侧坐伸腿，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, side sit, legs extended to one side, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "side_sit"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_side_sit_012",
+      "scope": "full",
+      "category": "side_sit",
+      "name_zh": "侧坐屈腿",
+      "name_en": "side sit",
+      "prompt_zh": "通用人偶线稿姿势：侧坐屈腿，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, side sit, knees bent, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "side_sit"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_lying_013",
+      "scope": "full",
+      "category": "lying",
+      "name_zh": "侧躺屈膝",
+      "name_en": "lying on side",
+      "prompt_zh": "通用人偶线稿姿势：侧躺屈膝，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, lying on side, knees bent, head on arm, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "adult",
+      "safe_mode_visible": false,
+      "tags": [
+        "full",
+        "lying"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_lying_014",
+      "scope": "full",
+      "category": "lying",
+      "name_zh": "仰躺伸展",
+      "name_en": "lying on back",
+      "prompt_zh": "通用人偶线稿姿势：仰躺伸展，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, lying on back, arms overhead stretch, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "adult",
+      "safe_mode_visible": false,
+      "tags": [
+        "full",
+        "lying"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_lying_015",
+      "scope": "full",
+      "category": "lying",
+      "name_zh": "俯卧托腮",
+      "name_en": "lying prone",
+      "prompt_zh": "通用人偶线稿姿势：俯卧托腮，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, lying prone, chin on hands, feet up, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "adult",
+      "safe_mode_visible": false,
+      "tags": [
+        "full",
+        "lying"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_squatting_016",
+      "scope": "full",
+      "category": "squatting",
+      "name_zh": "蹲姿回望",
+      "name_en": "squatting looking back",
+      "prompt_zh": "通用人偶线稿姿势：蹲姿回望，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, squatting looking back, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "squatting"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_squatting_017",
+      "scope": "full",
+      "category": "squatting",
+      "name_zh": "街头蹲姿",
+      "name_en": "street-style squat",
+      "prompt_zh": "通用人偶线稿姿势：街头蹲姿，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, street-style squat, elbows on knees, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "squatting"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_leaning_forward_018",
+      "scope": "full",
+      "category": "leaning_forward",
+      "name_zh": "前倾近镜",
+      "name_en": "leaning forward toward camera",
+      "prompt_zh": "通用人偶线稿姿势：前倾近镜，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, leaning forward toward camera, hands on knees, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "leaning_forward"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_leaning_forward_019",
+      "scope": "full",
+      "category": "leaning_forward",
+      "name_zh": "弯腰扶膝",
+      "name_en": "bent forward hands on knees",
+      "prompt_zh": "通用人偶线稿姿势：弯腰扶膝，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, bent forward hands on knees, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "leaning_forward"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_leaning_back_020",
+      "scope": "full",
+      "category": "leaning_back",
+      "name_zh": "后仰拱腰",
+      "name_en": "leaning back arched",
+      "prompt_zh": "通用人偶线稿姿势：后仰拱腰，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, leaning back arched, arms behind, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "leaning_back"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_leaning_back_021",
+      "scope": "full",
+      "category": "leaning_back",
+      "name_zh": "仰头后仰",
+      "name_en": "head tilted back",
+      "prompt_zh": "通用人偶线稿姿势：仰头后仰，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, head tilted back, chest open, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "leaning_back"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_twist_022",
+      "scope": "full",
+      "category": "twist",
+      "name_zh": "扭身回眸",
+      "name_en": "seated torso twist looking back",
+      "prompt_zh": "通用人偶线稿姿势：扭身回眸，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, seated torso twist looking back, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "twist"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_twist_023",
+      "scope": "full",
+      "category": "twist",
+      "name_zh": "展臂扭转",
+      "name_en": "standing twist arms spread",
+      "prompt_zh": "通用人偶线稿姿势：展臂扭转，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, standing twist arms spread, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "twist"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_standing_024",
+      "scope": "full",
+      "category": "standing",
+      "name_zh": "走秀步",
+      "name_en": "runway stride walking pose",
+      "prompt_zh": "通用人偶线稿姿势：走秀步，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, runway stride walking pose, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "standing"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_standing_025",
+      "scope": "full",
+      "category": "standing",
+      "name_zh": "插兜站姿",
+      "name_en": "standing hands in pockets",
+      "prompt_zh": "通用人偶线稿姿势：插兜站姿，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, standing hands in pockets, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "standing"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_full_standing_026",
+      "scope": "full",
+      "category": "standing",
+      "name_zh": "拎包站姿",
+      "name_en": "standing holding bag at side",
+      "prompt_zh": "通用人偶线稿姿势：拎包站姿，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, standing holding bag at side, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "full",
+        "standing"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_upper_cute_027",
+      "scope": "upper",
+      "category": "cute",
+      "name_zh": "比心手势",
+      "name_en": "upper body finger heart gesture",
+      "prompt_zh": "通用人偶线稿姿势：比心手势，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, upper body finger heart gesture, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "upper",
+        "cute"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_upper_cute_028",
+      "scope": "upper",
+      "category": "cute",
+      "name_zh": "托脸卖萌",
+      "name_en": "upper body hands framing cheeks",
+      "prompt_zh": "通用人偶线稿姿势：托脸卖萌，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, upper body hands framing cheeks, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "upper",
+        "cute"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_upper_cute_029",
+      "scope": "upper",
+      "category": "cute",
+      "name_zh": "撩发半身",
+      "name_en": "upper body tucking hair behind ear",
+      "prompt_zh": "通用人偶线稿姿势：撩发半身，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, upper body tucking hair behind ear, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "upper",
+        "cute"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_upper_cute_030",
+      "scope": "upper",
+      "category": "cute",
+      "name_zh": "指向镜头",
+      "name_en": "upper body pointing at camera",
+      "prompt_zh": "通用人偶线稿姿势：指向镜头，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, upper body pointing at camera, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "upper",
+        "cute"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_upper_emphasis_031",
+      "scope": "upper",
+      "category": "emphasis",
+      "name_zh": "扶锁骨",
+      "name_en": "upper body hands on collarbones",
+      "prompt_zh": "通用人偶线稿姿势：扶锁骨，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, upper body hands on collarbones, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "upper",
+        "emphasis"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_upper_emphasis_032",
+      "scope": "upper",
+      "category": "emphasis",
+      "name_zh": "扶腰半身",
+      "name_en": "upper body hands on waist",
+      "prompt_zh": "通用人偶线稿姿势：扶腰半身，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, upper body hands on waist, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "upper",
+        "emphasis"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_upper_emphasis_033",
+      "scope": "upper",
+      "category": "emphasis",
+      "name_zh": "背手挺胸",
+      "name_en": "upper body hands behind back",
+      "prompt_zh": "通用人偶线稿姿势：背手挺胸，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, upper body hands behind back, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "general",
+      "safe_mode_visible": true,
+      "tags": [
+        "upper",
+        "emphasis"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_upper_daring_034",
+      "scope": "upper",
+      "category": "daring",
+      "name_zh": "扶颈侧身",
+      "name_en": "upper body side turn hand at neck",
+      "prompt_zh": "通用人偶线稿姿势：扶颈侧身，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, upper body side turn hand at neck, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "adult",
+      "safe_mode_visible": false,
+      "tags": [
+        "upper",
+        "daring"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_upper_daring_035",
+      "scope": "upper",
+      "category": "daring",
+      "name_zh": "仰头半身",
+      "name_en": "upper body head back eyes closed",
+      "prompt_zh": "通用人偶线稿姿势：仰头半身，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, upper body head back eyes closed, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "adult",
+      "safe_mode_visible": false,
+      "tags": [
+        "upper",
+        "daring"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    },
+    {
+      "id": "pose_upper_daring_036",
+      "scope": "upper",
+      "category": "daring",
+      "name_zh": "抱臂侧望",
+      "name_en": "upper body arms crossed looking aside",
+      "prompt_zh": "通用人偶线稿姿势：抱臂侧望，无脸无发无衣，白底黑线",
+      "prompt_en": "neutral mannequin line-art pose, upper body arms crossed looking aside, bald featureless, no clothes, black contour lines on pure white background",
+      "views": {
+        "front": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "three_quarter": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "side": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "back": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        },
+        "high_angle": {
+          "lineart": null,
+          "depth": null,
+          "status": "pending_generation"
+        }
+      },
+      "rating": "adult",
+      "safe_mode_visible": false,
+      "tags": [
+        "upper",
+        "daring"
+      ],
+      "provenance": {
+        "method": "self_generated",
+        "status": "seed"
+      },
+      "license": "muse-persona-original"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "total_groups": 153,
+  "views": [
+    "front",
+    "three_quarter",
+    "side",
+    "back",
+    "high_angle"
+  ],
+  "systems": [
+    {
+      "id": "full_standard",
+      "label_zh": "全身单人",
+      "groups": 73
+    },
+    {
+      "id": "upper",
+      "label_zh": "上半身单人",
+      "groups": 80
+    },
+    {
+      "id": "full_adult",
+      "label_zh": "全身性感（预留，安全模式隐藏）",
+      "groups": 0
+    },
+    {
+      "id": "duo",
+      "label_zh": "双人（预留，安全模式隐藏）",
+      "groups": 0
+    }
+  ],
+  "categories": [
+    {
+      "scope": "full",
+      "id": "sitting",
+      "label_zh": "坐姿",
+      "target_groups": 14
+    },
+    {
+      "scope": "full",
+      "id": "standing",
+      "label_zh": "站姿",
+      "target_groups": 14
+    },
+    {
+      "scope": "full",
+      "id": "kneeling",
+      "label_zh": "跪姿",
+      "target_groups": 10
+    },
+    {
+      "scope": "full",
+      "id": "side_sit",
+      "label_zh": "侧坐",
+      "target_groups": 8
+    },
+    {
+      "scope": "full",
+      "id": "lying",
+      "label_zh": "躺姿",
+      "target_groups": 9
+    },
+    {
+      "scope": "full",
+      "id": "squatting",
+      "label_zh": "蹲姿",
+      "target_groups": 6
+    },
+    {
+      "scope": "full",
+      "id": "leaning_forward",
+      "label_zh": "前倾",
+      "target_groups": 6
+    },
+    {
+      "scope": "full",
+      "id": "leaning_back",
+      "label_zh": "后仰",
+      "target_groups": 3
+    },
+    {
+      "scope": "full",
+      "id": "twist",
+      "label_zh": "扭转回眸",
+      "target_groups": 3
+    },
+    {
+      "scope": "upper",
+      "id": "cute",
+      "label_zh": "可爱手势",
+      "target_groups": 25
+    },
+    {
+      "scope": "upper",
+      "id": "emphasis",
+      "label_zh": "曲线强调",
+      "target_groups": 25
+    },
+    {
+      "scope": "upper",
+      "id": "daring",
+      "label_zh": "大胆性感",
+      "target_groups": 30
+    }
+  ]
+}
