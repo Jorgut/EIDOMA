@@ -1,0 +1,41 @@
+{
+  "frames": 282,
+  "fps": 30,
+  "score": null,
+  "status": "BLOCKING_ONLY",
+  "release_key": 135,
+  "heel_drift_mm": 0.0,
+  "heel_L_z_mm": [
+    0.0,
+    32.43158
+  ],
+  "max_length_drift_mm": 8e-05,
+  "support_offset_x_mm_while_L_heel_raised": [
+    10.04838,
+    15.08916
+  ],
+  "shoulder_half_frame": 129,
+  "pelvis_half_frame": 133,
+  "face_half_frame": 121,
+  "peak_head_rotation_deg_per_frame": 1.06425,
+  "relative_neck_yaw_deg": [
+    -23.03366,
+    -4.6009
+  ],
+  "pad_clearance_mm_during_hold": [
+    1.19998,
+    1.20002
+  ],
+  "hold_frames_inside_gap": 93,
+  "hold_count": 93,
+  "gap_at_R_plus_8_mm": 33.15619,
+  "depth_negative_control_rejected": true,
+  "limb_negative_control_detected": true,
+  "grip_edge_xyz_step_at_release_mm": 14.330571,
+  "hem_z_overshoot_before_drop_mm": 0.116467,
+  "hem_low_frame": 147,
+  "hem_rebound_z_mm": 11.920959,
+  "changed_timing_first_difference_F": 136,
+  "reloaded_max_error_mm": 0.000228,
+  "intersecting_pair_frame_counts": {}
+}
