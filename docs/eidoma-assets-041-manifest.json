@@ -1,0 +1,476 @@
+{
+  "task": "EIDOMA 04.1 asset sync manifest (public list only; no originals uploaded)",
+  "baseline_commit": "4781fa263f35828003b33e91e3ee373ea956c426",
+  "baseline": {
+    "total": 819,
+    "active": 554,
+    "archived": 265,
+    "max_id": 1163
+  },
+  "current": {
+    "total": 875,
+    "active": 585,
+    "archived": 290,
+    "max_id": 1219
+  },
+  "increment_new_ids": [
+    1164,
+    1165,
+    1166,
+    1167,
+    1168,
+    1169,
+    1170,
+    1171,
+    1172,
+    1173,
+    1174,
+    1175,
+    1176,
+    1177,
+    1178,
+    1179,
+    1180,
+    1181,
+    1182,
+    1183,
+    1184,
+    1185,
+    1186,
+    1187,
+    1188,
+    1189,
+    1190,
+    1191,
+    1192,
+    1193,
+    1194,
+    1195,
+    1196,
+    1197,
+    1198,
+    1199,
+    1200,
+    1201,
+    1202,
+    1203,
+    1204,
+    1205,
+    1206,
+    1207,
+    1208,
+    1209,
+    1210,
+    1211,
+    1212,
+    1213,
+    1214,
+    1215,
+    1216,
+    1217,
+    1218,
+    1219
+  ],
+  "increment_new": [
+    {
+      "id": 1164,
+      "name": "【Masha·睡衣·家居】祖母绿缎面睡衣·沙发斜躺",
+      "archived": false,
+      "note": "分类：睡衣·家居；姿势：沙发斜躺侧卧撑头；家具：沙发；睡衣来源 #1076 祖母绿缎面款式转Masha；人+家具真透明无房间场景，赤脚，Option1，只入库不换装"
+    },
+    {
+      "id": 1165,
+      "name": "【Masha·睡衣·家居】酒红缎面长袍·床上侧卧",
+      "archived": false,
+      "note": "分类：睡衣·家居；姿势：床上侧卧手肘撑头；家具：床；睡衣来源 #1078 酒红缎面长睡裙长袍款式转Masha；人+家具真透明无房间场景，赤脚，Option1，只入库不换装"
+    },
+    {
+      "id": 1166,
+      "name": "【Masha·睡衣·家居】粉色丝质短袖睡衣·懒人沙发仰靠",
+      "archived": false,
+      "note": "分类：睡衣·家居；姿势：懒人沙发仰靠屈膝；家具：懒人沙发；睡衣来源 #1097 粉色丝质短袖款式转Masha；人+家具真透明无房间场景，赤脚，Option1，只入库不换装"
+    },
+    {
+      "id": 1167,
+      "name": "【Masha·睡衣·家居】薰衣草紫缎面长袍·瑜伽垫仰卧",
+      "archived": false,
+      "note": "分类：睡衣·家居；姿势：瑜伽垫仰卧俯拍双臂过头；家具：瑜伽垫；睡衣来源 #1091 薰衣草紫缎面款式转Masha；人+家具真透明无房间场景，赤脚，Option1，只入库不换装"
+    },
+    {
+      "id": 1168,
+      "name": "【Masha·旗袍】白色旗袍黑滚边露趾拖鞋",
+      "archived": false,
+      "note": "模特Masha；分类旗袍；redo86 #517 v3约92/100替换，透明Option1，不换形象。"
+    },
+    {
+      "id": 1169,
+      "name": "【Masha·制服·角色】浅粉交叉长袖百褶长裙套装",
+      "archived": false,
+      "note": "redo86 #534新版入库替换，旧#534归档；真透明Option1，未换形象"
+    },
+    {
+      "id": 1170,
+      "name": "【Masha·连衣裙】灰缎挂脖深V双高开衩露背短裙新版",
+      "archived": false,
+      "note": "模特Masha；分类连衣裙；redo86 #615新版新增，原版#615保留不归档；Misha确认保留原版增加此版；真透明原图"
+    },
+    {
+      "id": 1171,
+      "name": "【Masha·连衣裙】浅灰白挂脖黑环中长裙重新设计",
+      "archived": true,
+      "note": "redo86 #895约90%新版，Misha确认入库替换归档；白底new-895-white→Avatar真透明Option1 1600×1600 RGBA；旧#895归档不删除；未换装。残差：脸偏窄偏幼、眼镜偏小，非100%。"
+    },
+    {
+      "id": 1172,
+      "name": "【Masha·连衣裙】浅灰白挂脖黑环中长裙重新设计",
+      "archived": false,
+      "note": "redo86 #895约90%新版，Misha选Option2替换Option1；Avatar真透明Option2 workspace/avatars/avatar-options-1798756123916854241-0-2.webp 1600×1600 RGBA；#1171归档不删除；未换装。残差：脸偏窄偏幼、眼镜偏小，非100%。"
+    },
+    {
+      "id": 1173,
+      "name": "【Masha·连衣裙】银白挂脖连衣裙黑滚边重新设计",
+      "archived": false,
+      "note": "模特Masha；分类连衣裙；redo86 #901约90%新版入库替换，Misha确认；白底new-901-white→Avatar真透明Option1 1600×1600 RGBA；旧#901归档不删除；未换装。残差：脸略窄偏年轻、眼镜偏小，非100%。"
+    },
+    {
+      "id": 1174,
+      "name": "【Masha·连衣裙】黑紫金挂脖超短伞裙895变体",
+      "archived": false,
+      "note": "895超短黑紫金版约90%新增；来源895重新设计超短版换配色；主版1172未动"
+    },
+    {
+      "id": 1175,
+      "name": "【Masha·连衣裙】白缎挂脖修身迷你裙重新设计",
+      "archived": false,
+      "note": "模特Masha；分类连衣裙；redo86 #914新版入库替换，Misha确认；白底new-914-white→Avatar真透明Option1 1600×1600 RGBA；旧#914归档不删除；未换装。残差：脸偏窄偏幼、眼镜偏小、腰掐腿长，非100%。"
+    },
+    {
+      "id": 1176,
+      "name": "【Masha·连衣裙】黑缎垂坠迷你裙重新设计",
+      "archived": false,
+      "note": "模特Masha；分类连衣裙；redo86 #918新版入库替换，旧#918归档；真透明Option1"
+    },
+    {
+      "id": 1177,
+      "name": "【Masha·皮革·漆皮】白罗纹上衣红皮感长裤重新设计",
+      "archived": false,
+      "note": "redo86 #917新版入库替换，透明Option1，未换形象；脸偏窄偏幼眼镜偏小，非100%"
+    },
+    {
+      "id": 1178,
+      "name": "【Masha·Drama·秀场】粉罗纹高领长尖前片黑迷你裙过膝靴重新设计",
+      "archived": true,
+      "note": "redo86 #925新版替换；set75B-redesign"
+    },
+    {
+      "id": 1179,
+      "name": "【Masha·连衣裙】黑条纹迷你裙重新设计",
+      "archived": false,
+      "note": "redo86-941-replace; old42-set26-redesign"
+    },
+    {
+      "id": 1180,
+      "name": "【Masha·Drama·秀场】粉罗纹高领长尖前片黑迷你裙过膝靴重新设计",
+      "archived": false,
+      "note": "redo86 #925新版Option2替换Option1 #1178；set75B-redesign"
+    },
+    {
+      "id": 1181,
+      "name": "【Masha·日常休闲】黑一字肩长袖高腰紧身裤套装",
+      "archived": false,
+      "note": "Pinterest low-1设计3，约90/100；黑一字肩长袖针织+黑高腰紧身裤+银吊坠项链+黑尖头高跟。残差：脸略窄偏幼、眼镜略小、腰掐腿长，非100%。"
+    },
+    {
+      "id": 1182,
+      "name": "【Masha·旗袍】白缎红绳围裙旗袍重新设计",
+      "archived": false,
+      "note": "redo86-951-replace; old42-set21-redesign"
+    },
+    {
+      "id": 1183,
+      "name": "【Masha·西装·职业】白衬衫黑领带阔腿裤重新设计",
+      "archived": false,
+      "note": "redo86 #952新版入库替换，Misha确认；白底new-952-white→Avatar真透明1600×1600 RGBA；旧#952归档不删除；未换装。残差：脸偏窄偏幼、眼镜偏小、腰掐腿长，非100%。"
+    },
+    {
+      "id": 1184,
+      "name": "【Katrina·民族服饰】卡尔梅克terlig长裙祖母绿",
+      "archived": false,
+      "note": "3D真透明；redo86 984新版入库替换，旧984归档"
+    },
+    {
+      "id": 1185,
+      "name": "【Masha·制服·角色】黑白女仆裙重新设计",
+      "archived": false,
+      "note": "redo86-977-replace; transparent avatar-1798781841049429651-3-edit.webp"
+    },
+    {
+      "id": 1186,
+      "name": "【Vadim·男装】蓝格泳裤泳镜重新设计",
+      "archived": false,
+      "note": "redo86 #961新版入库替换，Misha确认；白底new-961-white→Avatar真透明Option1 1600×1600 RGBA；旧#961归档不删除；未换装。残差：脸偏年轻偏窄、比例重绘，非100%。"
+    },
+    {
+      "id": 1187,
+      "name": "【Masha·连衣裙】金绑带中长裙重新设计",
+      "archived": false,
+      "note": "redo86-978-replace; old #978 archived"
+    },
+    {
+      "id": 1188,
+      "name": "【Liam·男装】蓝白卡通睡衣",
+      "archived": false,
+      "note": "3D透明 redo86优化v3约93/100替换#964"
+    },
+    {
+      "id": 1189,
+      "name": "【Liam·男装】白薄荷跑步背心",
+      "archived": false,
+      "note": "redo86 #988新版约90/100入库替换，Misha确认；白底new-988-white→Avatar真透明Option1 1600×1600 RGBA；旧#988归档不删除；未换装。残差：脸偏年轻偏窄、比例重绘近似，非100%。"
+    },
+    {
+      "id": 1190,
+      "name": "【Masha·日常休闲】黑紫金大镂空机能运动套装重新设计",
+      "archived": false,
+      "note": "redo86 992 redesign bigger cutout about90/100; replaces 992"
+    },
+    {
+      "id": 1191,
+      "name": "【Masha·连衣裙】黑渔网椭圆纹章裙重新设计",
+      "archived": false,
+      "note": "redo86 #983新版约92/100入库替换，Misha确认；白底new-983-white→Avatar真透明Option1 1600×1600 RGBA；旧#983归档不删除；未换装。残差：脸偏窄偏幼、眼镜偏小、腰掐腿长，非100%。"
+    },
+    {
+      "id": 1192,
+      "name": "【Masha·连衣裙】黑紫金挂脖不对称荷叶边短裙891设计1变体",
+      "archived": false,
+      "note": "complete42 batchA新增，891设计1变体，真透明Option1，原891保留，未穿，残差脸偏窄幼眼镜偏小非100%"
+    },
+    {
+      "id": 1193,
+      "name": "【Masha·连衣裙】祖母绿金挂脖不对称荷叶边短裙891设计2变体",
+      "archived": false,
+      "note": "complete42 batchA新增891设计2真透明原891保留未穿残差非100%"
+    },
+    {
+      "id": 1194,
+      "name": "【Masha·连衣裙】酒红玫瑰金挂脖不对称荷叶边短裙折扇891设计5变体",
+      "archived": false,
+      "note": "complete42 batchA新增891设计5真透明原891保留未穿残差非100%"
+    },
+    {
+      "id": 1195,
+      "name": "【Masha·连衣裙】香槟黑挂脖不对称荷叶边短裙舞姿891设计6变体",
+      "archived": false,
+      "note": "complete42 batchA新增891设计6真透明原891保留未穿残差非100%"
+    },
+    {
+      "id": 1196,
+      "name": "【Masha·连衣裙】宝蓝银挂脖不对称荷叶边短裙891设计4变体",
+      "archived": false,
+      "note": "complete42 batchA新增891设计4真透明原891保留未穿残差非100%"
+    },
+    {
+      "id": 1197,
+      "name": "【Masha·连衣裙】黑紫金水滴镂空挂脖不对称荷叶边短裙891镂空1变体",
+      "archived": false,
+      "note": "complete42 batchA新增891镂空1真透明原891保留未穿残差非100%"
+    },
+    {
+      "id": 1198,
+      "name": "【Masha·性感·情趣】酒红挂脖金环露脐腰镂空伞裙895露脐变体",
+      "archived": false,
+      "note": "complete42 batchA新增895露脐真透明未穿残差非100%"
+    },
+    {
+      "id": 1199,
+      "name": "【Masha·连衣裙】祖母绿金月牙镂空挂脖不对称荷叶边短裙891镂空2变体",
+      "archived": false,
+      "note": "complete42 batchA新增891镂空2真透明原891保留未穿残差非100%"
+    },
+    {
+      "id": 1200,
+      "name": "【Masha·性感·情趣】黑紫金交叉挂脖金环短上衣伞裙892重新设计变体",
+      "archived": false,
+      "note": "complete42 batchA新增892变体真透明原892保留未穿残差非100%"
+    },
+    {
+      "id": 1201,
+      "name": "【Masha·性感·情趣】酒红挂脖金环双侧腰镂空伞裙895腰镂空变体",
+      "archived": false,
+      "note": "complete42 batchA新增895腰镂空真透明未穿残差非100%"
+    },
+    {
+      "id": 1202,
+      "name": "【Masha·连衣裙】香槟黑梅花镂空挂脖不对称荷叶边短裙舞姿891镂空6变体",
+      "archived": false,
+      "note": "complete42 batchA新增891镂空6真透明原891保留未穿残差非100%"
+    },
+    {
+      "id": 1203,
+      "name": "【Masha·连衣裙】祖母绿金挂脖不对称荷叶边短裙M中镂空891变体",
+      "archived": false,
+      "note": "complete42 batchB新增891M镂空真透明原891保留未穿残差非100%"
+    },
+    {
+      "id": 1204,
+      "name": "【Masha·连衣裙】黑蕾丝长裙重新设计",
+      "archived": false,
+      "note": "complete42 batchB 968新版真透明替换旧968未穿残差非100%"
+    },
+    {
+      "id": 1205,
+      "name": "【Masha·连衣裙】粉红爱心结构迷你裙重新设计",
+      "archived": false,
+      "note": "complete42 batchB 916新版真透明替换旧916未穿残差非100%"
+    },
+    {
+      "id": 1206,
+      "name": "【Masha·节日】深红金梅花挂脖不对称荷叶边短裙新年款891变体",
+      "archived": false,
+      "note": "complete42 batchB新增891新年真透明原891保留未穿残差非100%"
+    },
+    {
+      "id": 1207,
+      "name": "【Masha·连衣裙】白蕾丝缎面裙重新设计",
+      "archived": false,
+      "note": "complete42 batchB 982新版真透明替换旧982未穿残差非100%"
+    },
+    {
+      "id": 1208,
+      "name": "【Masha·连衣裙】黑丝绒侧镂空绑带抹胸迷你裙883重做",
+      "archived": false,
+      "note": "complete42 batchC 883重做约88真透明替换旧883未穿残差非100%"
+    },
+    {
+      "id": 1209,
+      "name": "【Masha·连衣裙】蓝宝石金挂脖不对称荷叶边短裙菱形镂空891变体",
+      "archived": false,
+      "note": "complete42 batchC新增891菱形镂空约90真透明原891保留未穿"
+    },
+    {
+      "id": 1210,
+      "name": "【Masha·连衣裙】深红金挂脖不对称荷叶边短裙爱心镂空891变体",
+      "archived": false,
+      "note": "complete42 batchC新增891爱心镂空约90真透明原891保留未穿"
+    },
+    {
+      "id": 1211,
+      "name": "【Masha·连衣裙】酒红玫瑰金挂脖不对称荷叶边短裙双圆镂空891变体",
+      "archived": false,
+      "note": "complete42 batchC新增891双圆镂空约89真透明原891保留未穿"
+    },
+    {
+      "id": 1212,
+      "name": "【Masha·连衣裙】象牙白深红金挂脖不对称荷叶边短裙891设计3",
+      "archived": false,
+      "note": "complete42 batchC新增891设计3约89真透明原891保留未穿"
+    },
+    {
+      "id": 1213,
+      "name": "【九尾狐·人物基准】粉白九尾狐站姿（动物形）",
+      "archived": false,
+      "note": "complete42 batchD九尾狐2真透明未穿"
+    },
+    {
+      "id": 1214,
+      "name": "【九尾狐·人物基准】粉白九尾狐坐姿（动物形）",
+      "archived": false,
+      "note": "complete42 batchD九尾狐1真透明未穿"
+    },
+    {
+      "id": 1215,
+      "name": "【Masha·制服·角色】粉白荷花九尾",
+      "archived": false,
+      "note": "complete42 batchD九尾7真透明未穿"
+    },
+    {
+      "id": 1216,
+      "name": "【Masha·制服·角色】紫黑暗夜九尾",
+      "archived": false,
+      "note": "complete42 batchD九尾5真透明未穿"
+    },
+    {
+      "id": 1217,
+      "name": "【Masha·制服·角色】黑红荆棘九尾",
+      "archived": false,
+      "note": "complete42 batchD九尾9真透明未穿"
+    },
+    {
+      "id": 1218,
+      "name": "【Masha·制服·角色】白银月夜九尾",
+      "archived": false,
+      "note": "complete42 batchD九尾3真透明未穿"
+    },
+    {
+      "id": 1219,
+      "name": "【Masha·制服·角色】红金宫廷九尾",
+      "archived": false,
+      "note": "complete42 batchD九尾6真透明未穿"
+    }
+  ],
+  "archived_status_changed_ids": [
+    517,
+    534,
+    883,
+    895,
+    901,
+    914,
+    916,
+    917,
+    918,
+    925,
+    941,
+    951,
+    952,
+    961,
+    964,
+    968,
+    977,
+    978,
+    982,
+    983,
+    984,
+    988,
+    992
+  ],
+  "verified_items": {
+    "1057": {
+      "name": "City-Indigo Masha version",
+      "version": "Avatar Option 1, 1600x1600 RGBA",
+      "source": "Dasha Wardrobe v1.0 item 24, transferred to Masha (garment only)",
+      "sha256": "17149f902fdd72b62025f21c92771036b06cc1d38e638f2b0f7ab6c83ef3f17f",
+      "bytes": 2580218,
+      "public_original": "not uploaded; status only"
+    },
+    "1164_1167_variant_sources": {
+      "1164": "source outfit #1076 emerald satin, sofa recline",
+      "1165": "source outfit #1078 burgundy robe, bed side-lying",
+      "1166": "source outfit #1097 pink short-sleeve pajama, beanbag recline",
+      "1167": "source outfit #1091 lavender robe, yoga-mat supine",
+      "standard": "person+furniture, true transparent, no room scene, barefoot, Option 1, stored not worn",
+      "sha256": {
+        "1164": "fa85459cf4f9fd895762d8cc02a74a31ce2c9cb1ff74fbf3028bee355c4137c4",
+        "1165": "98ad9abbeb1f05c805c0f7a446c60dee715d570edd2e0ddcc2dbb6854d96f97a",
+        "1166": "7aaaf75081d0fe484d1eb7e85d07c598d7fb106d188e516546d2d3ca9c79fdc4",
+        "1167": "bd3e2f2ee3b4b8c1adf299e9e6a2feb1f838c709111c9b4e52fab6a865c1203c"
+      }
+    },
+    "638": {
+      "name": "Jojo base four-view v10",
+      "status": "superseded old Jojo; DO NOT auto-select; excluded from selection",
+      "archived_in_wardrobe": false
+    },
+    "P001": {
+      "single_image": "exists locally (thin black contour pose reference, 95256 bytes, sha256 c9ffc0a1b359fbbc8aa20f0fad6a273fc375faebe22283c3240d77ad2d82b480)",
+      "depth_map": "missing - pose depth directory empty; 36 seed groups x5 views pending_generation per audit",
+      "public_original": "not uploaded; status only"
+    }
+  },
+  "gaps": [
+    "asset_sha256 for most wardrobe rows not exported by wardrobe API",
+    "P001 depth map missing",
+    "1168-1219 originals not uploaded (public approval per item not confirmed)",
+    "#638 remains unarchived in wardrobe despite superseded status - selection must exclude manually"
+  ]
+}
