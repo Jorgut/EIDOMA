@@ -1,3 +1,17 @@
+# EIDOMA · Masha / T02C · R3.1 复核更正
+
+2027-01-01 · **未通过，原 96/100 和达标结论撤回。当前成片分数留空。**
+
+观片反馈指出人物僵硬、扭曲。原表的 39 + 38 + 10 分来自人物、服装、鞋与配饰。另给的动作 9 分没有充分验证全身运动。外观相似度不足以证明动作可用。视频规格检查仍有效。F000、F141、F281 仅用于一致性对照。
+
+重新运行旧工程的投影检查。在 F041 至 F132，拇指和纱边两标记的屏幕距离约 0.88 至 0.89 px。F078 两点在旧工程的深度分别为 −100.45、−6.94，食指标记为 −81.45。两指标记位于纱边的同一侧。此处是旧渲染器的内部坐标，不能换算为真人的手指间距。solveHand 先在相机空间对齐捏点，原检查又采用同一投影。这个结果不能证实指腹夹住了纱。亮边追踪也无法单独验证松手后布料的受力。
+
+**Rejected. The 96/100 self-rating and pass have been withdrawn.** The old test checked matching screen positions while the two finger markers were on the same side of the cloth in depth at F078. The original file checks remain valid. No replacement score has been assigned.
+
+以下为原始自评，保留供追溯，所有验收判断已作废。
+
+<details><summary>历史自评记录 · Superseded</summary>
+
 # EIDOMA · Masha / T02C · R3.1 动作复核
 
 2026-12-31 · 07 竖版场景 · 黑色短衬裙与外层薄纱 · 单片内部复核
@@ -48,3 +62,5 @@ python3 review_motion.py /path/to/review.mp4 --match
 ```
 
 上级脚本的 `--match` 对应 R3 的旧记录。更换 FFmpeg 版本后，解码或色彩转换舍入可能影响局部误差与亮边像素坐标。
+
+</details>
