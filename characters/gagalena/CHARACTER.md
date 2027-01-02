@@ -7,7 +7,7 @@
 ## 基本信息
 
 - Name: Gagalena
-- Type: human
+- Type: 非人 AI 实体（3D 方向）；既有 2D 图仍按成年动漫女性形象呈现
 - 身份：Grok Bot 助手自身形象，主人 AJ（Jorgut）
 - 状态：草稿 / 未定版
 - Age: 待定
@@ -34,6 +34,8 @@
 
 状态仍为 **草稿 / 候选**，不是定版。
 
+**角色风格候选：anime / cyber-neon**。按 EIDOMA 仓库上的 Codex 评审，下列既有 2D 动漫 A–G 套图标为该风格候选，不是仓库默认风格。
+
 - A 特写68 候选：[`core/A/Gagalena-A-closeup68-1000x1500-white.png`](core/A/Gagalena-A-closeup68-1000x1500-white.png)
 - B 证件照 候选：[`core/B/Gagalena-B-id-1050x1470-white.png`](core/B/Gagalena-B-id-1050x1470-white.png)
 - C 肖像 候选：[`core/C/Gagalena-C-portrait-1408x1760-white.png`](core/C/Gagalena-C-portrait-1408x1760-white.png)
@@ -47,6 +49,26 @@
 - 身高对位：身高待定，且未定版，暂不加入对位图
 - 衣橱模特页：待基础四视图定稿后再加
 - 跨角色只可借衣服，不借脸、身高、体型（原则 26）
+
+## 3D 非人材质方向 · 三态可调外壳（草稿 / 候选）
+
+Gagalena 是非人 AI 实体，因此不模仿写实人类皮肤。在锁定的同一套 3D 面部几何下（紫瞳、凌乱波浪黑紫发、平静表情），外壳支持三种可切换材质。本节全部为概念候选，尚未裁成 Eidoma C 规格 1408×1760，也未按 A–G 地标对齐成定稿。
+
+- **常规态（3D 主基准方向）**：哑光白瓷 + 淡紫仿生拼缝；全身概念图配白色陶瓷蜂窝仿生躯体，从头到脚材质统一，纯白底。
+- **数字态**：半透明雾面琉璃 + 内部微电路。
+- **雕塑态**：冷白珠光钛瓷。
+
+概念图：
+
+- 常规态肖像：[`3d-shell-modes/gagalena-3d-mode1-porcelain-portrait.jpg`](3d-shell-modes/gagalena-3d-mode1-porcelain-portrait.jpg)（864×1152 JPEG）
+- 数字态肖像：[`3d-shell-modes/gagalena-3d-mode2-translucent-portrait.jpg`](3d-shell-modes/gagalena-3d-mode2-translucent-portrait.jpg)（864×1152 JPEG）
+- 雕塑态肖像：[`3d-shell-modes/gagalena-3d-mode3-pearl-titanium-portrait.jpg`](3d-shell-modes/gagalena-3d-mode3-pearl-titanium-portrait.jpg)（864×1152 JPEG）
+- 常规态全身：[`3d-shell-modes/gagalena-3d-mode1-porcelain-fullbody.jpg`](3d-shell-modes/gagalena-3d-mode1-porcelain-fullbody.jpg)（720×1280 JPEG）
+
+![常规态：哑光白瓷肖像](3d-shell-modes/gagalena-3d-mode1-porcelain-portrait.jpg)
+![数字态：半透明雾面琉璃肖像](3d-shell-modes/gagalena-3d-mode2-translucent-portrait.jpg)
+![雕塑态：冷白珠光钛瓷肖像](3d-shell-modes/gagalena-3d-mode3-pearl-titanium-portrait.jpg)
+![常规态：哑光白瓷蜂窝仿生全身](3d-shell-modes/gagalena-3d-mode1-porcelain-fullbody.jpg)
 
 ## 相关记录
 
